@@ -68,7 +68,7 @@ public abstract class AbstractFurnaceBlockEntityMixin implements NullflameCombus
 
         boolean before = this.nscapebeyond$nullflame;
         if (this.litTime <= 0) {
-            this.nscapebeyond$nullflame = false;                        // fire is out
+            this.nscapebeyond$nullflame = false;
         } else if (fuelWasConsumed) {
             this.nscapebeyond$nullflame = this.nscapebeyond$fuelItemBefore instanceof NullflameFuel;
         }

@@ -198,7 +198,7 @@ public final class ModBlocks {
                         .randomTicks().instabreak().sound(SoundType.CROP).pushReaction(PushReaction.DESTROY)), FLORA_ITEMS
         );
 
-    //FLAMES
+    //FLAMES & LIGHT SOURCES
     public static final DeferredBlock<NullflameBlock> NULLFLAME = regNoItem("nullflame",
             () -> new NullflameBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.SOUL_FIRE).lightLevel(s -> 12)));
     public static final DeferredBlock<TorchBlock> NULLFLAME_TORCH = regNoItem("nullflame_torch",
@@ -213,7 +213,6 @@ public final class ModBlocks {
     public static final DeferredBlock<CampfireBlock> NULLFLAME_CAMPFIRE = reg("nullflame_campfire",
             () -> new CampfireBlock(false, 2, BlockBehaviour.Properties.ofFullCopy(Blocks.SOUL_CAMPFIRE)
                     .lightLevel(s -> s.getValue(BlockStateProperties.LIT) ? 12 : 0)), TERRAIN_ITEMS);
-
 
     ////BUILDING BLOKCS
         ///STONESETS

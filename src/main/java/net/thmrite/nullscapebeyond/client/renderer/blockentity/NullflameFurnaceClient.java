@@ -56,25 +56,45 @@ public final class NullflameFurnaceClient {
             }
         }
 
+
+
         @SubscribeEvent
         public static void onRenderForeground(ContainerScreenEvent.Render.Foreground event) {
             if (!(event.getContainerScreen() instanceof AbstractFurnaceScreen<?> screen)) return;
+
             AbstractFurnaceMenu menu = screen.getMenu();
+
             if (!menu.isLit() || !furnaceIsNullflame()) return;
 
             ResourceLocation background = screen instanceof BlastFurnaceScreen ? BG_BLAST
                     : screen instanceof SmokerScreen ? BG_SMOKER : BG_FURNACE;
+
             GuiGraphics graphics = event.getGuiGraphics();
+
+
             int x = 56;
             int y = 36;
-            int rows = (int) Math.min(14, menu.getLitProgress() + 1);   // same height vanilla draws
 
-            // 1) wipe vanilla's lit flame by redrawing the empty flame slot from the screen's own background
+            int rows = Math.max(1, Math.min(14,
+                    (int) Math.ceil(menu.getLitProgress() * 14.0F)
+            ));
+
             graphics.blit(background, x, y, 56, 36, 14, 14);
-            // 2) the nullflame icon (16x16 scaled to the 14x14 slot), cut from the top as the fuel runs out
-            graphics.enableScissor(x, y + 14 - rows, x + 14, y + 14);
-            graphics.blit(ICON, x, y, 14, 14, 0.0F, 0.0F, 16, 16, 16, 16);
-            graphics.disableScissor();
+
+            int srcRows = Math.max(1,
+                    (int) Math.ceil(rows * 16.0F / 14.0F));
+
+            int srcTop = 16 - srcRows;
+
+            // Draw custom flame, aligned from the bottom.
+            graphics.blit(
+                    ICON,
+                    x, y + 14 - rows,
+                    14, rows,
+                    0.0F, (float) srcTop,
+                    16, srcRows,
+                    16, 16
+            );
         }
 
         private static boolean furnaceIsNullflame() {
