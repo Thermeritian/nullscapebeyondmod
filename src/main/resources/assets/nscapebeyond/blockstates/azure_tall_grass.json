@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "half=lower": {
+      "model": "nscapebeyond:block/azure_tall_grass_bottom"
+    },
+    "half=upper": {
+      "model": "nscapebeyond:block/azure_tall_grass_top"
+    }
+  }
+}

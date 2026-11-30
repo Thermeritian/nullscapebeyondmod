@@ -101,7 +101,14 @@ public final class ModBlocks {
 
     //GRASS BLOCKS
     public static final DeferredBlock<NullGrassBlock> AZURE_GRASS_BLOCK = reg("azure_grass_block",
-            () -> new NullGrassBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK).mapColor(MapColor.COLOR_LIGHT_BLUE)), TERRAIN_ITEMS);
+            () -> new NullGrassBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK).mapColor(MapColor.COLOR_LIGHT_BLUE),
+                    () -> List.of(
+                            new NullGrassBlock.Plant(ModBlocks.AZURE_GRASS, 6),
+                            new NullGrassBlock.Plant(ModBlocks.AZURE_TALL_GRASS, 2),
+                            new NullGrassBlock.Plant(ModBlocks.AZURE_CERULIANITES, 1),
+                            new NullGrassBlock.Plant(ModBlocks.IVORY_FIDDLEHEAD, 1))),
+
+            TERRAIN_ITEMS);
     public static final DeferredBlock<NullGrassBlock> VIRIDIAN_GRASS_BLOCK = reg("viridian_grass_block",
             () -> new NullGrassBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK).mapColor(MapColor.COLOR_LIGHT_GREEN)), TERRAIN_ITEMS);
     public static final DeferredBlock<NullGrassBlock> SCARLET_GRASS_BLOCK = reg("scarlet_grass_block",
@@ -156,8 +163,11 @@ public final class ModBlocks {
             () -> new RotatedPillarBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.MUSHROOM_STEM).mapColor(MapColor.COLOR_LIGHT_BLUE)), FLORA_ITEMS);
     public static final DeferredBlock<HangingRootsBlock> COBALT_MUSHROOM_HANGING_ROOTS = reg("cobalt_mushroom_hanging_roots",
             () -> new HangingRootsBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.HANGING_ROOTS).mapColor(MapColor.COLOR_LIGHT_BLUE)), FLORA_ITEMS);
-    public static final DeferredBlock<NullPlantBlock> AZURE_GRASS = reg("azure_grass",
-            () -> new NullPlantBlock(plant(MapColor.COLOR_LIGHT_BLUE).replaceable()), FLORA_ITEMS);
+    public static final DeferredBlock<BonemealToTallBlock> AZURE_GRASS = reg("azure_grass",
+            () -> new BonemealToTallBlock(plant(MapColor.COLOR_LIGHT_BLUE).replaceable(), ModBlocks.AZURE_TALL_GRASS), FLORA_ITEMS);
+    public static final DeferredBlock<DoublePlantBlock> AZURE_TALL_GRASS = reg("azure_tall_grass",
+            () -> new DoublePlantBlock(plant(MapColor.COLOR_LIGHT_BLUE).replaceable()),
+             b -> new DoubleHighBlockItem(b, new Item.Properties()), FLORA_ITEMS);
     public static final DeferredBlock<NullPlantBlock> AZURE_CERULIANITES = reg("azure_cerulianites",
             () -> new NullPlantBlock(plant(MapColor.COLOR_CYAN)), FLORA_ITEMS);
     public static final DeferredBlock<NullPlantBlock> IVORY_FIDDLEHEAD = reg("ivory_fiddlehead",
