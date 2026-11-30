@@ -34,6 +34,7 @@
   "block.nscapebeyond.level_objet": "Level Object",
 
   "block.nscapebeyond.nullsoil": "Nullsoil",
+  "block.nscapebeyond.nullsoil_farmland": "Nullsoil Farmland",
   "block.nscapebeyond.azure_grass_block": "Azure Grass Block",
   "block.nscapebeyond.viridian_grass_block": "Viridian Grass Block",
   "block.nscapebeyond.scarlet_grass_block": "Scarlet Grass Block",
@@ -96,6 +97,15 @@
   "block.nscapebeyond.deeponion": "Deeponion",
   "item.nscapebeyond.deeponion": "Deeponion",
   "item.nscapebeyond.deeponion_cooked": "Cooked Deeponion",
+
+  "block.nscapebeyond.wild_linen": "Wild Linen",
+  "block.nscapebeyond.linen": "Linen",
+  "block.nscapebeyond.linen_hale": "Linen Hale",
+  "block.nscapebeyond.gilded_mushroom": "Gilded Mushroom",
+  "item.nscapebeyond.gilded_mushroom": "Gilded Mushroom",
+  "item.nscapebeyond.linen": "Linen",
+  "item.nscapebeyond.linen_seeds": "Linen Seeds",
+  "item.nscapebeyond.gilded_mushroom_cooked": "Cooked Gilded Mushroom",
 
   "block.nscapebeyond.azure_log": "Azure Log",
   "item.nscapebeyond.azure_log": "Azure Log",

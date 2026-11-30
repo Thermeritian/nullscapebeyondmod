@@ -62,6 +62,8 @@ public class ModCreativeTabs {
                         output.accept(ModItems.BLIGHTED_VIAL.get());
                         output.accept(ModItems.STILLCLAY_SHARD.get());
                         output.accept(ModItems.PALE_SALT.get());
+                        output.accept(ModItems.LINEN.get());
+                        output.accept(ModItems.LINEN_SEEDS.get());
                     })
                     .build());
     public static final DeferredHolder<CreativeModeTab, CreativeModeTab> FOOD =
@@ -72,6 +74,7 @@ public class ModCreativeTabs {
                         output.accept(ModItems.NULLAPPLE.get());
                         output.accept(ModItems.DEEPONION_COOKED.get());
                         output.accept(ModItems.ROSSA_KALE.get());
+                        output.accept(ModItems.GILDED_MUSHROOM_COOKED);
                     })
                     .build());
 

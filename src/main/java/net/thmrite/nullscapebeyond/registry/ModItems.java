@@ -1,5 +1,7 @@
 package net.thmrite.nullscapebeyond.registry;
 
+import net.minecraft.world.effect.MobEffectInstance;
+import net.minecraft.world.effect.MobEffects;
 import net.minecraft.world.food.FoodProperties;
 import net.minecraft.world.item.BucketItem;
 import net.minecraft.world.item.Item;
@@ -13,6 +15,7 @@ import net.thmrite.nullscapebeyond.accessory.ClassAccessory;
 import net.thmrite.nullscapebeyond.accessory.ClassSensitiveAccessory;
 import net.thmrite.nullscapebeyond.accessory.GeoAccessoryItem;
 import net.thmrite.nullscapebeyond.accessory.NormalAccessory;
+import net.minecraft.world.item.ItemNameBlockItem;
 import net.thmrite.nullscapebeyond.accessory.classaccessory.*;
 import net.thmrite.nullscapebeyond.item.*;
 
@@ -65,6 +68,11 @@ public final class ModItems {
             () -> new NullflameBottleItem(new Item.Properties()));
 
     public static final DeferredItem<Item> PALE_SALT = ITEMS.registerSimpleItem("pale_salt");
+    public static final DeferredItem<Item> LINEN = ITEMS.registerSimpleItem("linen");
+
+    //seeds
+    public static final DeferredItem<Item> LINEN_SEEDS = ITEMS.register("linen_seeds",
+            () -> new ItemNameBlockItem(ModBlocks.LINEN.get(), new Item.Properties()));
 
 
     //food
@@ -74,6 +82,9 @@ public final class ModItems {
             new Item.Properties().food(new FoodProperties.Builder().nutrition(3).saturationModifier(0.3F).build()));
     public static final DeferredItem<Item> DEEPONION_COOKED = ITEMS.registerSimpleItem("deeponion_cooked",
             new Item.Properties().food(new FoodProperties.Builder().nutrition(5).saturationModifier(0.6F).build()));
+    public static final DeferredItem<Item> GILDED_MUSHROOM_COOKED = ITEMS.registerSimpleItem("gilded_mushroom_cooked",
+            new Item.Properties().food(new FoodProperties.Builder().nutrition(5).saturationModifier(0.6F)
+                    .effect(() -> new MobEffectInstance(MobEffects.CONFUSION, 10 * 20), 0.01F).build()));   // 1/100 chance of 10 s of nausea
 
     //tools
     public static final DeferredItem<MartBucketItem> MART_BUCKET =

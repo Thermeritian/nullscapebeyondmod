@@ -17,6 +17,24 @@
     },
     "nscapebeyond:rossa_kale": {
       "chance": 0.65
+    },
+    "nscapebeyond:gilded_mushroom": {
+      "chance": 0.65
+    },
+    "nscapebeyond:gilded_mushroom_cooked": {
+      "chance": 0.65
+    },
+    "nscapebeyond:linen": {
+      "chance": 0.65
+    },
+    "nscapebeyond:linen_seeds": {
+      "chance": 0.3
+    },
+    "nscapebeyond:wild_linen": {
+      "chance": 0.65
+    },
+    "nscapebeyond:linen_hale": {
+      "chance": 0.85
     }
   }
 }

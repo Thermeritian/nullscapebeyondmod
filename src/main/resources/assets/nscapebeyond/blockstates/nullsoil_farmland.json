@@ -1,0 +1,28 @@
+{
+  "variants": {
+    "moisture=0": {
+      "model": "nscapebeyond:block/nullsoil_farmland"
+    },
+    "moisture=1": {
+      "model": "nscapebeyond:block/nullsoil_farmland"
+    },
+    "moisture=2": {
+      "model": "nscapebeyond:block/nullsoil_farmland"
+    },
+    "moisture=3": {
+      "model": "nscapebeyond:block/nullsoil_farmland"
+    },
+    "moisture=4": {
+      "model": "nscapebeyond:block/nullsoil_farmland"
+    },
+    "moisture=5": {
+      "model": "nscapebeyond:block/nullsoil_farmland"
+    },
+    "moisture=6": {
+      "model": "nscapebeyond:block/nullsoil_farmland"
+    },
+    "moisture=7": {
+      "model": "nscapebeyond:block/nullsoil_farmland_moist"
+    }
+  }
+}

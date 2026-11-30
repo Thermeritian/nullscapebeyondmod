@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=y": {
+      "model": "nscapebeyond:block/linen_hale"
+    },
+    "axis=z": {
+      "model": "nscapebeyond:block/linen_hale_horizontal",
+      "x": 90
+    },
+    "axis=x": {
+      "model": "nscapebeyond:block/linen_hale_horizontal",
+      "x": 90,
+      "y": 90
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:smoking",
+  "category": "food",
+  "ingredient": {
+    "item": "nscapebeyond:gilded_mushroom"
+  },
+  "experience": 0.35,
+  "cookingtime": 100,
+  "result": {
+    "id": "nscapebeyond:gilded_mushroom_cooked"
+  }
+}

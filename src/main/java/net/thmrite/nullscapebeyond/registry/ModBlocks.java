@@ -96,6 +96,8 @@ public final class ModBlocks {
     ////TERRAIN
     public static final DeferredBlock<Block> NULLSOIL = reg("nullsoil",
             () -> new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.DIRT).mapColor(MapColor.TERRACOTTA_BROWN)), TERRAIN_ITEMS);
+    public static final DeferredBlock<NullsoilFarmlandBlock> NULLSOIL_FARMLAND = regNoItem("nullsoil_farmland",
+            () -> new NullsoilFarmlandBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.FARMLAND)));
 
     //GRASS BLOCKS
     public static final DeferredBlock<NullGrassBlock> AZURE_GRASS_BLOCK = reg("azure_grass_block",
@@ -162,6 +164,13 @@ public final class ModBlocks {
             () -> new NullPlantBlock(plant(MapColor.SNOW)), FLORA_ITEMS);
     public static final DeferredBlock<PinkPetalsBlock> CELESTINE_FLOWERS = reg("celestine_flowers",
             () -> new PinkPetalsBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.PINK_PETALS).mapColor(MapColor.COLOR_PURPLE)), FLORA_ITEMS);
+    public static final DeferredBlock<LinenBlock> LINEN = regNoItem("linen",
+            () -> new LinenBlock(BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_LIGHT_BLUE).noCollission().randomTicks()
+                    .instabreak().sound(SoundType.CROP).pushReaction(PushReaction.DESTROY)));
+    public static final DeferredBlock<NullPlantBlock> WILD_LINEN = reg("wild_linen",
+            () -> new NullPlantBlock(plant(MapColor.COLOR_LIGHT_GREEN)), FLORA_ITEMS);
+    public static final DeferredBlock<HayBlock> LINEN_HALE = reg("linen_hale",
+            () -> new HayBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.HAY_BLOCK)), FLORA_ITEMS);
 
     ////NATURAL BLOCKS (SEA)
     public static final DeferredBlock<RiftweedBlock> RIFTWEED = reg("riftweed",
@@ -197,6 +206,10 @@ public final class ModBlocks {
                 () -> new WildRossaBlock(BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_PURPLE).noCollission()
                         .randomTicks().instabreak().sound(SoundType.CROP).pushReaction(PushReaction.DESTROY)), FLORA_ITEMS
         );
+    public static final DeferredBlock<GildedMushroomBlock> GILDED_MUSHROOM = reg("gilded_mushroom",
+            () -> new GildedMushroomBlock(plant(MapColor.GOLD)),
+            b -> new ItemNameBlockItem(b, new Item.Properties().food(new FoodProperties.Builder().nutrition(2).saturationModifier(0.3F).build())),
+            FLORA_ITEMS);
 
     //FLAMES & LIGHT SOURCES
     public static final DeferredBlock<NullflameBlock> NULLFLAME = regNoItem("nullflame",

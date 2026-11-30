@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "nscapebeyond:block/linen_hale_top",
+    "side": "nscapebeyond:block/linen_hale_side"
+  }
+}
