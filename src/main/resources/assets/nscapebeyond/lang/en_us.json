@@ -286,6 +286,7 @@
   "entity.nscapebeyond.mart": "Mart",
   "entity.nscapebeyond.water_jolt": "Water Jolt",
   "entity.nscapebeyond.infestor": "Void Infestor",
+  "entity.nscapebeyond.razorbloom": "Razorbloom",
 
   "itemGroup.nscapebeyond.accessories": "Accessories",
   "itemGroup.nscapebeyond.class_accessories": "Class Accessories",
@@ -299,6 +300,7 @@
 
   "item.nscapebeyond.mart_spawn_egg": "Mart Spawn Egg",
   "item.nscapebeyond.infestor_spawn_egg": "Void Infestor Spawn Egg",
+  "item.nscapebeyond.razorbloom_spawn_egg": "Razorbloom Spawn Egg",
 
 
 

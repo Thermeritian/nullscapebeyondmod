@@ -132,5 +132,17 @@
       "nscapebeyond:effect/generic_voidbound_idle_4",
       "nscapebeyond:effect/generic_voidbound_idle_5"
     ]
-  }
+  },
+
+  "entity.razorbloom.death": { "sounds": ["nscapebeyond:entity/razorbloom/death"] },
+  "entity.razorbloom.hurt":  { "sounds": ["nscapebeyond:entity/razorbloom/hurt_0", "nscapebeyond:entity/razorbloom/hurt_1"] },
+  "entity.razorbloom.flap":  { "sounds": [
+    "nscapebeyond:entity/razorbloom/razorbloom_fly_flap_0",
+    "nscapebeyond:entity/razorbloom/razorbloom_fly_flap_1",
+    "nscapebeyond:entity/razorbloom/razorbloom_fly_flap_2" ] },
+  "entity.razorbloom.yell":  { "sounds": [ { "name": "nscapebeyond:entity/razorbloom/razorbloom_yell", "stream": true } ] },
+  "entity.razorbloom.sing":  { "sounds": [
+    "nscapebeyond:entity/razorbloom/sing_0",
+    "nscapebeyond:entity/razorbloom/sing_1",
+    "nscapebeyond:entity/razorbloom/sing_2" ] }
 }

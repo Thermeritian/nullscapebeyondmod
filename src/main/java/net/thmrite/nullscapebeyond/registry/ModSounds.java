@@ -55,6 +55,13 @@ public class ModSounds {
     public static final DeferredHolder<SoundEvent, SoundEvent> INFESTOR_LEAP = register("entity.infestor.leap");
     public static final DeferredHolder<SoundEvent, SoundEvent> VOIDBOUND_IDLE = register("effect.voidbound.idle");
 
+    //RAZORBLOOM
+    public static final DeferredHolder<SoundEvent, SoundEvent> RAZORBLOOM_DEATH = register("entity.razorbloom.death");
+    public static final DeferredHolder<SoundEvent, SoundEvent> RAZORBLOOM_HURT  = register("entity.razorbloom.hurt");
+    public static final DeferredHolder<SoundEvent, SoundEvent> RAZORBLOOM_FLAP  = register("entity.razorbloom.flap");
+    public static final DeferredHolder<SoundEvent, SoundEvent> RAZORBLOOM_YELL  = register("entity.razorbloom.yell");
+    public static final DeferredHolder<SoundEvent, SoundEvent> RAZORBLOOM_SING  = register("entity.razorbloom.sing");
+
     //PROJECTILES
     // WATER JOLT
     public static final DeferredHolder<SoundEvent, SoundEvent> WATER_JOLT_HIT = register("entity.water_jolt.hit");

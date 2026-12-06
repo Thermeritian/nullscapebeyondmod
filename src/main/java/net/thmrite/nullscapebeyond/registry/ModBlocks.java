@@ -29,8 +29,6 @@ public final class ModBlocks {
     public static final DeferredRegister.Blocks BLOCKS = DeferredRegister.createBlocks(NullscapeBeyond.MODID);
     public static final DeferredRegister.Items BLOCK_ITEMS = DeferredRegister.createItems(NullscapeBeyond.MODID);
 
-    ////////////HELPERS
-
     public static <T extends Block> DeferredBlock<T> reg(String name, Supplier<T> block, Function<T, Item> item,
                                                          List<Supplier<? extends ItemLike>> tab) {
         DeferredBlock<T> registered = BLOCKS.register(name, block);
@@ -44,6 +42,7 @@ public final class ModBlocks {
         return BLOCKS.register(name, block);
     }
 
+    ////////////HELPERS
     //Stone Derivatives Helper
     public record StoneVariants(DeferredBlock<StairBlock> stairs, DeferredBlock<SlabBlock> slab, DeferredBlock<WallBlock> wall) {}
     private static StoneVariants variants(String name, Supplier<? extends Block> base) {

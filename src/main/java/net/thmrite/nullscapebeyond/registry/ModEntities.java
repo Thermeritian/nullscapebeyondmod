@@ -58,10 +58,19 @@ public final class ModEntities {
     // Infestor
     public static final DeferredHolder<EntityType<?>, EntityType<InfestorEntity>> INFESTOR =
             ENTITIES.register("infestor", () -> EntityType.Builder.of(InfestorEntity::new, MobCategory.MONSTER)
-                    .sized(0.9F, 0.6F)      // match your model's size
+                    .sized(0.9F, 0.6F)
                     .eyeHeight(0.65F)
                     .clientTrackingRange(8)
                     .build("infestor"));
+
+    //Razorbloom
+    public static final DeferredHolder<EntityType<?>, EntityType<RazorbloomEntity>> RAZORBLOOM = ENTITIES.register("razorbloom",
+            () -> EntityType.Builder.of(RazorbloomEntity::new, MobCategory.CREATURE)
+                    .sized(0.5F, 0.5F)
+                    .eyeHeight(0.7F)
+                    .clientTrackingRange(10)
+                    .build(NullscapeBeyond.MODID + ":razorbloom"));
+
 
     private ModEntities() {}
 }

@@ -97,6 +97,8 @@ public final class ModItems {
                     ModEntities.MART, 0x3A7BD5, 0x9BE3FF, new Item.Properties()));
     public static final DeferredItem<Item> INFESTOR_SPAWN_EGG = ITEMS.register("infestor_spawn_egg",
             () -> new DeferredSpawnEggItem(ModEntities.INFESTOR, 0x1B1033, 0xD9C2FF, new Item.Properties()));
+    public static final DeferredItem<DeferredSpawnEggItem> RAZORBLOOM_SPAWN_EGG = ITEMS.register("razorbloom_spawn_egg",
+            () -> new DeferredSpawnEggItem(ModEntities.RAZORBLOOM, 0xE0457B, 0x3B2A5C, new Item.Properties()));
 
 
     private ModItems() {}

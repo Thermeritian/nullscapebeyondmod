@@ -85,6 +85,7 @@ public class ModCreativeTabs {
                     .displayItems((params, output) -> {
                         output.accept(ModItems.MART_SPAWN_EGG.get());
                         output.accept(ModItems.INFESTOR_SPAWN_EGG.get());
+                        output.accept(ModItems.RAZORBLOOM_SPAWN_EGG.get());
                     })
                     .build());
 

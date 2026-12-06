@@ -1,8 +1,7 @@
-package net.thmrite.nullscapebeyond.client.events;
+package net.thmrite.nullscapebeyond.client.events.entity;
 
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.player.LocalPlayer;
-import net.neoforged.api.distmarker.Dist;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.common.EventBusSubscriber;
 import net.neoforged.neoforge.client.event.RenderHandEvent;
