@@ -62,6 +62,12 @@ public class ModSounds {
     public static final DeferredHolder<SoundEvent, SoundEvent> RAZORBLOOM_YELL  = register("entity.razorbloom.yell");
     public static final DeferredHolder<SoundEvent, SoundEvent> RAZORBLOOM_SING  = register("entity.razorbloom.sing");
 
+    //CHIRPER
+    public static final DeferredHolder<SoundEvent, SoundEvent> CHIRPER_DEATH = register("entity.chirper.death");
+    public static final DeferredHolder<SoundEvent, SoundEvent> CHIRPER_HURT  = register("entity.chirper.hurt");
+    public static final DeferredHolder<SoundEvent, SoundEvent> CHIRPER_IDLE  = register("entity.chirper.idle");
+    public static final DeferredHolder<SoundEvent, SoundEvent> CHIRPER_STEP  = register("entity.chirper.step");
+
     //PROJECTILES
     // WATER JOLT
     public static final DeferredHolder<SoundEvent, SoundEvent> WATER_JOLT_HIT = register("entity.water_jolt.hit");

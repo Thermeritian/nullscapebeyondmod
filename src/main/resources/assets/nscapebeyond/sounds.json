@@ -288,6 +288,29 @@
       "nscapebeyond:entity/razorbloom/sing_2"
     ]
   },
+  "entity.chirper.death": {
+    "sounds": [
+      "nscapebeyond:entity/chirper/chirper_death"] },
+  "entity.chirper.hurt":  {
+    "sounds": [
+      "nscapebeyond:entity/chirper/chirper_hurt_1",
+      "nscapebeyond:entity/chirper/chirper_hurt_2",
+      "nscapebeyond:entity/chirper/chirper_hurt_3"
+    ]
+  },
+  "entity.chirper.idle":  {
+    "sounds": [
+    "nscapebeyond:entity/chirper/chirper_idle_1", "nscapebeyond:entity/chirper/chirper_idle_2", "nscapebeyond:entity/chirper/chirper_idle_3",
+    "nscapebeyond:entity/chirper/chirper_idle_4", "nscapebeyond:entity/chirper/chirper_idle_5"
+    ]
+  },
+  "entity.chirper.step":  {
+    "sounds": [
+      "nscapebeyond:entity/chirper/chirper_step_1",
+      "nscapebeyond:entity/chirper/chirper_step_2"
+    ]
+  },
+
   "block.nullgrass.break": {
     "subtitle": "subtitles.block.generic.break",
     "sounds": [

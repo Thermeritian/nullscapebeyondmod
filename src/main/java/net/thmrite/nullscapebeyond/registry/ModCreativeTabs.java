@@ -64,6 +64,7 @@ public class ModCreativeTabs {
                         output.accept(ModItems.PALE_SALT.get());
                         output.accept(ModItems.LINEN.get());
                         output.accept(ModItems.LINEN_SEEDS.get());
+                        output.accept(ModItems.EMBERQUILL.get());
                     })
                     .build());
     public static final DeferredHolder<CreativeModeTab, CreativeModeTab> FOOD =
@@ -74,7 +75,9 @@ public class ModCreativeTabs {
                         output.accept(ModItems.NULLAPPLE.get());
                         output.accept(ModItems.DEEPONION_COOKED.get());
                         output.accept(ModItems.ROSSA_KALE.get());
-                        output.accept(ModItems.GILDED_MUSHROOM_COOKED);
+                        output.accept(ModItems.GILDED_MUSHROOM_COOKED.get());
+                        output.accept(ModItems.RAW_HAM.get());
+                        output.accept(ModItems.COOKED_HAM.get());
                     })
                     .build());
 
@@ -86,6 +89,7 @@ public class ModCreativeTabs {
                         output.accept(ModItems.MART_SPAWN_EGG.get());
                         output.accept(ModItems.INFESTOR_SPAWN_EGG.get());
                         output.accept(ModItems.RAZORBLOOM_SPAWN_EGG.get());
+                        output.accept(ModItems.CHIRPER_SPAWN_EGG.get());
                     })
                     .build());
 

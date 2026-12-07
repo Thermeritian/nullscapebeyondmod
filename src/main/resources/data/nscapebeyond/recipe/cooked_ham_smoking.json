@@ -1,0 +1,1 @@
+{ "type": "minecraft:smoking", "category": "food", "ingredient": { "item": "nscapebeyond:raw_ham" }, "result": { "id": "nscapebeyond:cooked_ham" }, "experience": 0.35, "cookingtime": 100 }

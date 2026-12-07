@@ -71,6 +71,13 @@ public final class ModEntities {
                     .clientTrackingRange(10)
                     .build(NullscapeBeyond.MODID + ":razorbloom"));
 
+    //Chirper
+    public static final DeferredHolder<EntityType<?>, EntityType<ChirperEntity>> CHIRPER = ENTITIES.register("chirper",
+            () -> EntityType.Builder.of(ChirperEntity::new, MobCategory.CREATURE)
+                    .sized(0.6F, 0.8F)      // ajuste ao tamanho real do modelo
+                    .eyeHeight(0.6F)
+                    .clientTrackingRange(10)
+                    .build(NullscapeBeyond.MODID + ":chirper"));
 
     private ModEntities() {}
 }

@@ -215,6 +215,10 @@
   "item.nscapebeyond.nulqua_bottle": "Nulqua Bottle",
   "block.nscapebeyond.nulqua_cauldron": "Nulqua Cauldron",
 
+  "item.nscapebeyond.raw_ham": "Raw Ham",
+  "item.nscapebeyond.cooked_ham": "Cooked Ham",
+  "item.nscapebeyond.emberquill": "Emberquill",
+
   "accessories.slot.head": "Head",
   "accessories.slot.torso": "Torso",
   "accessories.slot.legs": "Legs",
@@ -287,6 +291,7 @@
   "entity.nscapebeyond.water_jolt": "Water Jolt",
   "entity.nscapebeyond.infestor": "Void Infestor",
   "entity.nscapebeyond.razorbloom": "Razorbloom",
+  "entity.nscapebeyond.chirper": "Chirper",
 
   "itemGroup.nscapebeyond.accessories": "Accessories",
   "itemGroup.nscapebeyond.class_accessories": "Class Accessories",
@@ -301,6 +306,7 @@
   "item.nscapebeyond.mart_spawn_egg": "Mart Spawn Egg",
   "item.nscapebeyond.infestor_spawn_egg": "Void Infestor Spawn Egg",
   "item.nscapebeyond.razorbloom_spawn_egg": "Razorbloom Spawn Egg",
+  "item.nscapebeyond.chirper_spawn_egg": "Chirper Spawn Egg",
 
 
 
