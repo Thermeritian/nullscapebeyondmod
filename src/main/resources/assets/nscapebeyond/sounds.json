@@ -1,93 +1,215 @@
 {
   "soundtrack.menu": {
     "sounds": [
-      { "name": "nscapebeyond:music/menu/title_screen", "stream": true },
-      { "name": "nscapebeyond:music/menu/voidbound", "stream": true }
+      {
+        "name": "nscapebeyond:music/menu/title_screen",
+        "stream": true
+      },
+      {
+        "name": "nscapebeyond:music/menu/voidbound",
+        "stream": true
+      }
     ]
   },
-
-  "menu.hover":  { "sounds": [ "nscapebeyond:menu/hover" ] },
-  "menu.click":  { "sounds": [ "nscapebeyond:menu/click" ] },
-  "menu.return": { "sounds": [ "nscapebeyond:menu/back" ] },
-
-  "generic_jump":  { "sounds": [ "nscapebeyond:movement/genericjump" ] },
-  "generic_extrajump":  { "sounds": [ "nscapebeyond:movement/genericextrajump" ] },
-  "generic_land": { "sounds": [ "nscapebeyond:class/charger/genericland" ] },
-
-  "diver_dive":  { "sounds": [ "nscapebeyond:class/diver/diver_dive" ] },
-  "diver_jump":  { "sounds": [ "nscapebeyond:class/diver/diver_jump" ] },
-  "diver_slide": { "sounds": [ "nscapebeyond:class/diver/diver_slide" ] },
-
-  "charger_charge":  { "sounds": [ "nscapebeyond:class/charger/charge" ] },
-  "charger_brake":  { "sounds": [ "nscapebeyond:class/charger/brake" ] },
-  "charger_bonk": { "sounds": [ "nscapebeyond:class/charger/bonk" ] },
-
-  "block.tile.walk": { "sounds": [
-    "nscapebeyond:block/tile/tile_walk1", "nscapebeyond:block/tile/tile_walk2", "nscapebeyond:block/tile/tile_walk3",
-    "nscapebeyond:block/tile/tile_walk4", "nscapebeyond:block/tile/tile_walk5", "nscapebeyond:block/tile/tile_walk6",
-    "nscapebeyond:block/tile/tile_walk7", "nscapebeyond:block/tile/tile_walk8", "nscapebeyond:block/tile/tile_walk9",
-    "nscapebeyond:block/tile/tile_walk10", "nscapebeyond:block/tile/tile_walk11"
-  ] },
-  "block.tile.run": { "sounds": [
-    "nscapebeyond:block/tile/tile_run1", "nscapebeyond:block/tile/tile_run2", "nscapebeyond:block/tile/tile_run3",
-    "nscapebeyond:block/tile/tile_run4", "nscapebeyond:block/tile/tile_run5", "nscapebeyond:block/tile/tile_run6",
-    "nscapebeyond:block/tile/tile_run7", "nscapebeyond:block/tile/tile_run8", "nscapebeyond:block/tile/tile_run9",
-    "nscapebeyond:block/tile/tile_run10", "nscapebeyond:block/tile/tile_run11"
-  ] },
-  "block.nullstone.walk": { "sounds": [
-    "nscapebeyond:block/nullstone/nullstone_walk1", "nscapebeyond:block/nullstone/nullstone_walk2",
-    "nscapebeyond:block/nullstone/nullstone_walk3", "nscapebeyond:block/nullstone/nullstone_walk4",
-    "nscapebeyond:block/nullstone/nullstone_walk5", "nscapebeyond:block/nullstone/nullstone_walk6",
-    "nscapebeyond:block/nullstone/nullstone_walk7", "nscapebeyond:block/nullstone/nullstone_walk8",
-    "nscapebeyond:block/nullstone/nullstone_walk9", "nscapebeyond:block/nullstone/nullstone_walk10",
-    "nscapebeyond:block/nullstone/nullstone_walk11"
-  ] },
-  "block.nullstone.run": { "sounds": [
-    "nscapebeyond:block/nullstone/nullstone_run1", "nscapebeyond:block/nullstone/nullstone_run2",
-    "nscapebeyond:block/nullstone/nullstone_run3", "nscapebeyond:block/nullstone/nullstone_run4",
-    "nscapebeyond:block/nullstone/nullstone_run5", "nscapebeyond:block/nullstone/nullstone_run6",
-    "nscapebeyond:block/nullstone/nullstone_run7", "nscapebeyond:block/nullstone/nullstone_run8",
-    "nscapebeyond:block/nullstone/nullstone_run9", "nscapebeyond:block/nullstone/nullstone_run10",
-    "nscapebeyond:block/nullstone/nullstone_run11"
-  ] },
-
-  "block.gift.collect": { "sounds": [ "nscapebeyond:block/gift/gift_collect" ] },
-  "block.golden_gift.collect": { "sounds": [ "nscapebeyond:block/golden_gift/golden_gift_collect" ] },
-  "block.tripmine.activate": { "sounds": [ "nscapebeyond:block/tripmine/tripmine_activate" ] },
-  "block.tripmine.detonate": { "sounds": [
-    { "name": "nscapebeyond:block/tripmine/tripmine_detonate", "attenuation_distance": 10 }
-  ] },
-
-  "shield_bash": { "sounds": [
-    "nscapebeyond:item/shield/bash_1",
-    "nscapebeyond:item/shield/bash_2",
-    "nscapebeyond:item/shield/bash_3",
-    "nscapebeyond:item/shield/bash_4"
-  ] },
-
-  "entity.beacon.enter": { "sounds": [
-    { "name": "nscapebeyond:entity/beacon/beacon_enter", "attenuation_distance": 32 }
-  ] },
-  "entity.beacon.idle": { "sounds": [
-    { "name": "nscapebeyond:entity/beacon/beacon_idle", "attenuation_distance": 64 }
-  ] },
-  "entity.beacon.spawn": { "sounds": [
-    { "name": "nscapebeyond:entity/beacon/beacon_spawn", "attenuation_distance": 96 }
-  ] },
-
-  "entity.mart.merge": { "sounds": ["nscapebeyond:entity/mart/mart_merge"] },
-  "entity.mart.death": { "sounds": ["nscapebeyond:entity/mart/mart_death"] },
-  "entity.mart.shoot": { "sounds": [
-    "nscapebeyond:entity/mart/mart_shoot_1",
-    "nscapebeyond:entity/mart/mart_shoot_2",
-    "nscapebeyond:entity/mart/mart_shoot_3"
-  ] },
-  "entity.water_jolt.hit": { "sounds": [
-    "nscapebeyond:entity/water_jolt/water_jolt_hit_1",
-    "nscapebeyond:entity/water_jolt/water_jolt_hit_2",
-    "nscapebeyond:entity/water_jolt/water_jolt_hit_3"
-  ] },
-
+  "menu.hover": {
+    "sounds": [
+      "nscapebeyond:menu/hover"
+    ]
+  },
+  "menu.click": {
+    "sounds": [
+      "nscapebeyond:menu/click"
+    ]
+  },
+  "menu.return": {
+    "sounds": [
+      "nscapebeyond:menu/back"
+    ]
+  },
+  "generic_jump": {
+    "sounds": [
+      "nscapebeyond:movement/genericjump"
+    ]
+  },
+  "generic_extrajump": {
+    "sounds": [
+      "nscapebeyond:movement/genericextrajump"
+    ]
+  },
+  "generic_land": {
+    "sounds": [
+      "nscapebeyond:class/charger/genericland"
+    ]
+  },
+  "diver_dive": {
+    "sounds": [
+      "nscapebeyond:class/diver/diver_dive"
+    ]
+  },
+  "diver_jump": {
+    "sounds": [
+      "nscapebeyond:class/diver/diver_jump"
+    ]
+  },
+  "diver_slide": {
+    "sounds": [
+      "nscapebeyond:class/diver/diver_slide"
+    ]
+  },
+  "charger_charge": {
+    "sounds": [
+      "nscapebeyond:class/charger/charge"
+    ]
+  },
+  "charger_brake": {
+    "sounds": [
+      "nscapebeyond:class/charger/brake"
+    ]
+  },
+  "charger_bonk": {
+    "sounds": [
+      "nscapebeyond:class/charger/bonk"
+    ]
+  },
+  "block.tile.walk": {
+    "sounds": [
+      "nscapebeyond:block/tile/tile_walk1",
+      "nscapebeyond:block/tile/tile_walk2",
+      "nscapebeyond:block/tile/tile_walk3",
+      "nscapebeyond:block/tile/tile_walk4",
+      "nscapebeyond:block/tile/tile_walk5",
+      "nscapebeyond:block/tile/tile_walk6",
+      "nscapebeyond:block/tile/tile_walk7",
+      "nscapebeyond:block/tile/tile_walk8",
+      "nscapebeyond:block/tile/tile_walk9",
+      "nscapebeyond:block/tile/tile_walk10",
+      "nscapebeyond:block/tile/tile_walk11"
+    ]
+  },
+  "block.tile.run": {
+    "sounds": [
+      "nscapebeyond:block/tile/tile_run1",
+      "nscapebeyond:block/tile/tile_run2",
+      "nscapebeyond:block/tile/tile_run3",
+      "nscapebeyond:block/tile/tile_run4",
+      "nscapebeyond:block/tile/tile_run5",
+      "nscapebeyond:block/tile/tile_run6",
+      "nscapebeyond:block/tile/tile_run7",
+      "nscapebeyond:block/tile/tile_run8",
+      "nscapebeyond:block/tile/tile_run9",
+      "nscapebeyond:block/tile/tile_run10",
+      "nscapebeyond:block/tile/tile_run11"
+    ]
+  },
+  "block.nullstone.walk": {
+    "sounds": [
+      "nscapebeyond:block/nullstone/nullstone_walk1",
+      "nscapebeyond:block/nullstone/nullstone_walk2",
+      "nscapebeyond:block/nullstone/nullstone_walk3",
+      "nscapebeyond:block/nullstone/nullstone_walk4",
+      "nscapebeyond:block/nullstone/nullstone_walk5",
+      "nscapebeyond:block/nullstone/nullstone_walk6",
+      "nscapebeyond:block/nullstone/nullstone_walk7",
+      "nscapebeyond:block/nullstone/nullstone_walk8",
+      "nscapebeyond:block/nullstone/nullstone_walk9",
+      "nscapebeyond:block/nullstone/nullstone_walk10",
+      "nscapebeyond:block/nullstone/nullstone_walk11"
+    ]
+  },
+  "block.nullstone.run": {
+    "sounds": [
+      "nscapebeyond:block/nullstone/nullstone_run1",
+      "nscapebeyond:block/nullstone/nullstone_run2",
+      "nscapebeyond:block/nullstone/nullstone_run3",
+      "nscapebeyond:block/nullstone/nullstone_run4",
+      "nscapebeyond:block/nullstone/nullstone_run5",
+      "nscapebeyond:block/nullstone/nullstone_run6",
+      "nscapebeyond:block/nullstone/nullstone_run7",
+      "nscapebeyond:block/nullstone/nullstone_run8",
+      "nscapebeyond:block/nullstone/nullstone_run9",
+      "nscapebeyond:block/nullstone/nullstone_run10",
+      "nscapebeyond:block/nullstone/nullstone_run11"
+    ]
+  },
+  "block.gift.collect": {
+    "sounds": [
+      "nscapebeyond:block/gift/gift_collect"
+    ]
+  },
+  "block.golden_gift.collect": {
+    "sounds": [
+      "nscapebeyond:block/golden_gift/golden_gift_collect"
+    ]
+  },
+  "block.tripmine.activate": {
+    "sounds": [
+      "nscapebeyond:block/tripmine/tripmine_activate"
+    ]
+  },
+  "block.tripmine.detonate": {
+    "sounds": [
+      {
+        "name": "nscapebeyond:block/tripmine/tripmine_detonate",
+        "attenuation_distance": 10
+      }
+    ]
+  },
+  "shield_bash": {
+    "sounds": [
+      "nscapebeyond:item/shield/bash_1",
+      "nscapebeyond:item/shield/bash_2",
+      "nscapebeyond:item/shield/bash_3",
+      "nscapebeyond:item/shield/bash_4"
+    ]
+  },
+  "entity.beacon.enter": {
+    "sounds": [
+      {
+        "name": "nscapebeyond:entity/beacon/beacon_enter",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "entity.beacon.idle": {
+    "sounds": [
+      {
+        "name": "nscapebeyond:entity/beacon/beacon_idle",
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "entity.beacon.spawn": {
+    "sounds": [
+      {
+        "name": "nscapebeyond:entity/beacon/beacon_spawn",
+        "attenuation_distance": 96
+      }
+    ]
+  },
+  "entity.mart.merge": {
+    "sounds": [
+      "nscapebeyond:entity/mart/mart_merge"
+    ]
+  },
+  "entity.mart.death": {
+    "sounds": [
+      "nscapebeyond:entity/mart/mart_death"
+    ]
+  },
+  "entity.mart.shoot": {
+    "sounds": [
+      "nscapebeyond:entity/mart/mart_shoot_1",
+      "nscapebeyond:entity/mart/mart_shoot_2",
+      "nscapebeyond:entity/mart/mart_shoot_3"
+    ]
+  },
+  "entity.water_jolt.hit": {
+    "sounds": [
+      "nscapebeyond:entity/water_jolt/water_jolt_hit_1",
+      "nscapebeyond:entity/water_jolt/water_jolt_hit_2",
+      "nscapebeyond:entity/water_jolt/water_jolt_hit_3"
+    ]
+  },
   "entity.infestor.hiss": {
     "sounds": [
       "nscapebeyond:entity/infestor/infestor_hiss_1",
@@ -133,16 +255,184 @@
       "nscapebeyond:effect/generic_voidbound_idle_5"
     ]
   },
-
-  "entity.razorbloom.death": { "sounds": ["nscapebeyond:entity/razorbloom/death"] },
-  "entity.razorbloom.hurt":  { "sounds": ["nscapebeyond:entity/razorbloom/hurt_0", "nscapebeyond:entity/razorbloom/hurt_1"] },
-  "entity.razorbloom.flap":  { "sounds": [
-    "nscapebeyond:entity/razorbloom/razorbloom_fly_flap_0",
-    "nscapebeyond:entity/razorbloom/razorbloom_fly_flap_1",
-    "nscapebeyond:entity/razorbloom/razorbloom_fly_flap_2" ] },
-  "entity.razorbloom.yell":  { "sounds": [ { "name": "nscapebeyond:entity/razorbloom/razorbloom_yell", "stream": true } ] },
-  "entity.razorbloom.sing":  { "sounds": [
-    "nscapebeyond:entity/razorbloom/sing_0",
-    "nscapebeyond:entity/razorbloom/sing_1",
-    "nscapebeyond:entity/razorbloom/sing_2" ] }
+  "entity.razorbloom.death": {
+    "sounds": [
+      "nscapebeyond:entity/razorbloom/death"
+    ]
+  },
+  "entity.razorbloom.hurt": {
+    "sounds": [
+      "nscapebeyond:entity/razorbloom/hurt_0",
+      "nscapebeyond:entity/razorbloom/hurt_1"
+    ]
+  },
+  "entity.razorbloom.flap": {
+    "sounds": [
+      "nscapebeyond:entity/razorbloom/razorbloom_fly_flap_0",
+      "nscapebeyond:entity/razorbloom/razorbloom_fly_flap_1",
+      "nscapebeyond:entity/razorbloom/razorbloom_fly_flap_2"
+    ]
+  },
+  "entity.razorbloom.yell": {
+    "sounds": [
+      {
+        "name": "nscapebeyond:entity/razorbloom/razorbloom_yell",
+        "stream": true
+      }
+    ]
+  },
+  "entity.razorbloom.sing": {
+    "sounds": [
+      "nscapebeyond:entity/razorbloom/sing_0",
+      "nscapebeyond:entity/razorbloom/sing_1",
+      "nscapebeyond:entity/razorbloom/sing_2"
+    ]
+  },
+  "block.nullgrass.break": {
+    "subtitle": "subtitles.block.generic.break",
+    "sounds": [
+      "nscapebeyond:block/nullgrass/nullgrass_brake_1",
+      "nscapebeyond:block/nullgrass/nullgrass_brake_2",
+      "nscapebeyond:block/nullgrass/nullgrass_brake_3",
+      "nscapebeyond:block/nullgrass/nullgrass_brake_4"
+    ]
+  },
+  "block.nullgrass.place": {
+    "subtitle": "subtitles.block.generic.place",
+    "sounds": [
+      "nscapebeyond:block/nullgrass/nullgrass_brake_1",
+      "nscapebeyond:block/nullgrass/nullgrass_brake_2",
+      "nscapebeyond:block/nullgrass/nullgrass_brake_3",
+      "nscapebeyond:block/nullgrass/nullgrass_brake_4"
+    ]
+  },
+  "block.nullgrass.hit": {
+    "subtitle": "subtitles.block.generic.hit",
+    "sounds": [
+      "nscapebeyond:block/nullgrass/nullgrass_mine_1",
+      "nscapebeyond:block/nullgrass/nullgrass_mine_2",
+      "nscapebeyond:block/nullgrass/nullgrass_mine_3",
+      "nscapebeyond:block/nullgrass/nullgrass_mine_4",
+      "nscapebeyond:block/nullgrass/nullgrass_mine_5",
+      "nscapebeyond:block/nullgrass/nullgrass_mine_6"
+    ]
+  },
+  "block.nullgrass.step": {
+    "subtitle": "subtitles.block.generic.footsteps",
+    "sounds": [
+      "nscapebeyond:block/nullgrass/nullgrass_step_1",
+      "nscapebeyond:block/nullgrass/nullgrass_step_2",
+      "nscapebeyond:block/nullgrass/nullgrass_step_3",
+      "nscapebeyond:block/nullgrass/nullgrass_step_4",
+      "nscapebeyond:block/nullgrass/nullgrass_step_5",
+      "nscapebeyond:block/nullgrass/nullgrass_step_6"
+    ]
+  },
+  "block.nullgrass.fall": {
+    "subtitle": "subtitles.block.generic.footsteps",
+    "sounds": [
+      "nscapebeyond:block/nullgrass/nullgrass_step_1",
+      "nscapebeyond:block/nullgrass/nullgrass_step_2",
+      "nscapebeyond:block/nullgrass/nullgrass_step_3",
+      "nscapebeyond:block/nullgrass/nullgrass_step_4",
+      "nscapebeyond:block/nullgrass/nullgrass_step_5",
+      "nscapebeyond:block/nullgrass/nullgrass_step_6"
+    ]
+  },
+  "block.nullsoil.break": {
+    "subtitle": "subtitles.block.generic.break",
+    "sounds": [
+      "nscapebeyond:block/nullsoil/nullsoil_brake_1",
+      "nscapebeyond:block/nullsoil/nullsoil_brake_2",
+      "nscapebeyond:block/nullsoil/nullsoil_brake_3",
+      "nscapebeyond:block/nullsoil/nullsoil_brake_4"
+    ]
+  },
+  "block.nullsoil.place": {
+    "subtitle": "subtitles.block.generic.place",
+    "sounds": [
+      "nscapebeyond:block/nullsoil/nullsoil_brake_1",
+      "nscapebeyond:block/nullsoil/nullsoil_brake_2",
+      "nscapebeyond:block/nullsoil/nullsoil_brake_3",
+      "nscapebeyond:block/nullsoil/nullsoil_brake_4"
+    ]
+  },
+  "block.nullsoil.hit": {
+    "subtitle": "subtitles.block.generic.hit",
+    "sounds": [
+      "nscapebeyond:block/nullsoil/nullsoil_mine_1",
+      "nscapebeyond:block/nullsoil/nullsoil_mine_2",
+      "nscapebeyond:block/nullsoil/nullsoil_mine_3",
+      "nscapebeyond:block/nullsoil/nullsoil_mine_4"
+    ]
+  },
+  "block.nullsoil.step": {
+    "subtitle": "subtitles.block.generic.footsteps",
+    "sounds": [
+      "nscapebeyond:block/nullsoil/nullsoil_step_1",
+      "nscapebeyond:block/nullsoil/nullsoil_step_2",
+      "nscapebeyond:block/nullsoil/nullsoil_step_3",
+      "nscapebeyond:block/nullsoil/nullsoil_step_4"
+    ]
+  },
+  "block.nullsoil.fall": {
+    "subtitle": "subtitles.block.generic.footsteps",
+    "sounds": [
+      "nscapebeyond:block/nullsoil/nullsoil_step_1",
+      "nscapebeyond:block/nullsoil/nullsoil_step_2",
+      "nscapebeyond:block/nullsoil/nullsoil_step_3",
+      "nscapebeyond:block/nullsoil/nullsoil_step_4"
+    ]
+  },
+  "block.nullslate.break": {
+    "subtitle": "subtitles.block.generic.break",
+    "sounds": [
+      "nscapebeyond:block/nullslate/nullslate_brake_1",
+      "nscapebeyond:block/nullslate/nullslate_brake_2",
+      "nscapebeyond:block/nullslate/nullslate_brake_3",
+      "nscapebeyond:block/nullslate/nullslate_brake_4"
+    ]
+  },
+  "block.nullslate.place": {
+    "subtitle": "subtitles.block.generic.place",
+    "sounds": [
+      "nscapebeyond:block/nullslate/nullslate_brake_1",
+      "nscapebeyond:block/nullslate/nullslate_brake_2",
+      "nscapebeyond:block/nullslate/nullslate_brake_3",
+      "nscapebeyond:block/nullslate/nullslate_brake_4"
+    ]
+  },
+  "block.nullslate.hit": {
+    "subtitle": "subtitles.block.generic.hit",
+    "sounds": [
+      "nscapebeyond:block/nullslate/nullslate_mine_1",
+      "nscapebeyond:block/nullslate/nullslate_mine_2",
+      "nscapebeyond:block/nullslate/nullslate_mine_3",
+      "nscapebeyond:block/nullslate/nullslate_mine_4",
+      "nscapebeyond:block/nullslate/nullslate_mine_5",
+      "nscapebeyond:block/nullslate/nullslate_mine_6"
+    ]
+  },
+  "block.nullslate.step": {
+    "subtitle": "subtitles.block.generic.footsteps",
+    "sounds": [
+      "nscapebeyond:block/nullslate/nullslate_step_1",
+      "nscapebeyond:block/nullslate/nullslate_step_2",
+      "nscapebeyond:block/nullslate/nullslate_step_3",
+      "nscapebeyond:block/nullslate/nullslate_step_4",
+      "nscapebeyond:block/nullslate/nullslate_step_5",
+      "nscapebeyond:block/nullslate/nullslate_step_6"
+    ]
+  },
+  "block.nullslate.fall": {
+    "subtitle": "subtitles.block.generic.footsteps",
+    "sounds": [
+      "nscapebeyond:block/nullslate/nullslate_step_1",
+      "nscapebeyond:block/nullslate/nullslate_step_2",
+      "nscapebeyond:block/nullslate/nullslate_step_3",
+      "nscapebeyond:block/nullslate/nullslate_step_4",
+      "nscapebeyond:block/nullslate/nullslate_step_5",
+      "nscapebeyond:block/nullslate/nullslate_step_6"
+    ]
+  }
 }

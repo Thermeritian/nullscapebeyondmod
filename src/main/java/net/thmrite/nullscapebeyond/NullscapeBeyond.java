@@ -39,6 +39,7 @@ public class NullscapeBeyond {
         modEventBus.addListener(this::addSignBlocks);
 
         ModSounds.SOUNDS.register(modEventBus);
+        ModSoundTypes.SOUND_EVENTS.register(modEventBus);
         ModBlockSounds.SOUND_EVENTS.register(modEventBus);
         ModTreeDecorators.DECORATORS.register(modEventBus);
         ModBlocks.BLOCKS.register(modEventBus);

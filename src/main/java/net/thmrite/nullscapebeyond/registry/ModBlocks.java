@@ -94,13 +94,13 @@ public final class ModBlocks {
 
     ////TERRAIN
     public static final DeferredBlock<Block> NULLSOIL = reg("nullsoil",
-            () -> new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.DIRT).mapColor(MapColor.TERRACOTTA_BROWN)), TERRAIN_ITEMS);
+            () -> new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.DIRT).mapColor(MapColor.TERRACOTTA_BROWN).sound(ModSoundTypes.NULLSOIL)), TERRAIN_ITEMS);
     public static final DeferredBlock<NullsoilFarmlandBlock> NULLSOIL_FARMLAND = regNoItem("nullsoil_farmland",
-            () -> new NullsoilFarmlandBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.FARMLAND)));
+            () -> new NullsoilFarmlandBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.FARMLAND).sound(ModSoundTypes.NULLSOIL)));
 
     //GRASS BLOCKS
     public static final DeferredBlock<NullGrassBlock> AZURE_GRASS_BLOCK = reg("azure_grass_block",
-            () -> new NullGrassBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK).mapColor(MapColor.COLOR_LIGHT_BLUE),
+            () -> new NullGrassBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK).mapColor(MapColor.COLOR_LIGHT_BLUE).sound(ModSoundTypes.NULLGRASS),
                     () -> List.of(
                             new NullGrassBlock.Plant(ModBlocks.AZURE_GRASS, 6),
                             new NullGrassBlock.Plant(ModBlocks.AZURE_TALL_GRASS, 2),
@@ -109,27 +109,27 @@ public final class ModBlocks {
 
             TERRAIN_ITEMS);
     public static final DeferredBlock<NullGrassBlock> VIRIDIAN_GRASS_BLOCK = reg("viridian_grass_block",
-            () -> new NullGrassBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK).mapColor(MapColor.COLOR_LIGHT_GREEN)), TERRAIN_ITEMS);
+            () -> new NullGrassBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK).mapColor(MapColor.COLOR_LIGHT_GREEN).sound(ModSoundTypes.NULLGRASS)), TERRAIN_ITEMS);
     public static final DeferredBlock<NullGrassBlock> SCARLET_GRASS_BLOCK = reg("scarlet_grass_block",
-            () -> new NullGrassBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK).mapColor(MapColor.COLOR_RED)), TERRAIN_ITEMS);
+            () -> new NullGrassBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK).mapColor(MapColor.COLOR_RED).sound(ModSoundTypes.NULLGRASS)), TERRAIN_ITEMS);
 
     //NULLSLATE
     public static final DeferredBlock<Block> NULLSLATE = reg("nullslate",
-            () -> new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.STONE).mapColor(MapColor.COLOR_GRAY)), TERRAIN_ITEMS);
+            () -> new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.STONE).mapColor(MapColor.COLOR_GRAY).sound(ModSoundTypes.NULLSLATE)), TERRAIN_ITEMS);
     public static final DeferredBlock<Block> NULLSLATE_COBBLED = reg("nullslate_cobbled",
-            () -> new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.COBBLESTONE).mapColor(MapColor.COLOR_GRAY)), TERRAIN_ITEMS);
+            () -> new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.COBBLESTONE).mapColor(MapColor.COLOR_GRAY).sound(ModSoundTypes.NULLSLATE)), TERRAIN_ITEMS);
     //NULLMARBLE
     public static final DeferredBlock<Block> NULLMARBLE = reg("nullmarble",
-            () -> new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.STONE).mapColor(MapColor.QUARTZ)), TERRAIN_ITEMS);
+            () -> new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.STONE).mapColor(MapColor.QUARTZ).sound(ModSoundTypes.NULLSLATE)), TERRAIN_ITEMS);
     //PALESAND
     public static final DeferredBlock<ColoredFallingBlock> PALESAND = reg("palesand",
             () -> new ColoredFallingBlock(new ColorRGBA(0xE9E2CF), BlockBehaviour.Properties.ofFullCopy(Blocks.SAND).mapColor(MapColor.QUARTZ)), TERRAIN_ITEMS);
     public static final DeferredBlock<Block> PALESANDSTONE = reg("palesandstone",
-            () -> new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.SANDSTONE).mapColor(MapColor.QUARTZ)), TERRAIN_ITEMS);
+            () -> new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.SANDSTONE).mapColor(MapColor.QUARTZ).sound(ModSoundTypes.NULLSLATE)), TERRAIN_ITEMS);
 
     //BLIGHT SHALE
     public static final DeferredBlock<ColoredFallingBlock> BLIGHTED_SHALE = reg("blighted_shale",
-            () -> new ColoredFallingBlock(new ColorRGBA(0x6B5F67), BlockBehaviour.Properties.ofFullCopy(Blocks.GRAVEL).mapColor(MapColor.COLOR_PURPLE)), TERRAIN_ITEMS);
+            () -> new ColoredFallingBlock(new ColorRGBA(0x6B5F67), BlockBehaviour.Properties.ofFullCopy(Blocks.GRAVEL).mapColor(MapColor.COLOR_PURPLE).sound(ModSoundTypes.NULLSOIL)), TERRAIN_ITEMS);
     public static final DeferredBlock<Block> BLIGHTED_SHALE_BRICKS = reg("blighted_shale_bricks",
             () -> new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.BRICKS).mapColor(MapColor.COLOR_PURPLE)), TERRAIN_ITEMS);
     public static final StoneVariants BLIGHTED_SHALE_BRICKS_VARIANTS = variants("blighted_shale_bricks", BLIGHTED_SHALE_BRICKS);
@@ -139,7 +139,7 @@ public final class ModBlocks {
 
     //STILLCLAY
     public static final DeferredBlock<Block> STILLCLAY = reg("stillclay",
-            () -> new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.CLAY)), TERRAIN_ITEMS);
+            () -> new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.CLAY).sound(ModSoundTypes.NULLSOIL)), TERRAIN_ITEMS);
 
     ////NATURAL BLOCKS (TERRAIN)
     public static final DeferredBlock<HangingLeavesBlock> AZURE_LEAVES_HANGING = regNoItem("azure_leaves_hanging",
@@ -150,12 +150,12 @@ public final class ModBlocks {
                     .sound(SoundType.GRASS)
                     .noOcclusion()
                     .ignitedByLava()
-                    .pushReaction(PushReaction.DESTROY)));
+                    .pushReaction(PushReaction.DESTROY).sound(ModSoundTypes.NULLGRASS)));
     public static final DeferredItem<Item> AZURE_LEAVES_HANGING_ITEM = ModItems.ITEMS.register("azure_leaves_hanging",
             () -> new BlockItem(AZURE_LEAVES_HANGING.get(), new Item.Properties()));
     public static final DeferredBlock<MushroomBlock> COBALT_MUSHROOM = reg("cobalt_mushroom",
             () -> new MushroomBlock(ModFeatures.COBALT_MUSHROOM_HUGE,
-                    BlockBehaviour.Properties.ofFullCopy(Blocks.RED_MUSHROOM).mapColor(MapColor.COLOR_BLUE)), FLORA_ITEMS);
+                    BlockBehaviour.Properties.ofFullCopy(Blocks.RED_MUSHROOM).mapColor(MapColor.COLOR_BLUE).sound(ModSoundTypes.NULLGRASS)), FLORA_ITEMS);
     public static final DeferredBlock<Block> COBALT_MUSHROOM_BLOCK = reg("cobalt_mushroom_block",
             () -> new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.RED_MUSHROOM_BLOCK).mapColor(MapColor.COLOR_BLUE)), FLORA_ITEMS);
     public static final DeferredBlock<RotatedPillarBlock> COBALT_MUSHROOM_STEM = reg("cobalt_mushroom_stem",
@@ -163,21 +163,21 @@ public final class ModBlocks {
     public static final DeferredBlock<HangingRootsBlock> COBALT_MUSHROOM_HANGING_ROOTS = reg("cobalt_mushroom_hanging_roots",
             () -> new HangingRootsBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.HANGING_ROOTS).mapColor(MapColor.COLOR_LIGHT_BLUE)), FLORA_ITEMS);
     public static final DeferredBlock<BonemealToTallBlock> AZURE_GRASS = reg("azure_grass",
-            () -> new BonemealToTallBlock(plant(MapColor.COLOR_LIGHT_BLUE).replaceable(), ModBlocks.AZURE_TALL_GRASS), FLORA_ITEMS);
+            () -> new BonemealToTallBlock(plant(MapColor.COLOR_LIGHT_BLUE).replaceable().sound(ModSoundTypes.NULLGRASS), ModBlocks.AZURE_TALL_GRASS), FLORA_ITEMS);
     public static final DeferredBlock<DoublePlantBlock> AZURE_TALL_GRASS = reg("azure_tall_grass",
-            () -> new DoublePlantBlock(plant(MapColor.COLOR_LIGHT_BLUE).replaceable()),
+            () -> new DoublePlantBlock(plant(MapColor.COLOR_LIGHT_BLUE).replaceable().sound(ModSoundTypes.NULLGRASS)),
              b -> new DoubleHighBlockItem(b, new Item.Properties()), FLORA_ITEMS);
     public static final DeferredBlock<NullPlantBlock> AZURE_CERULIANITES = reg("azure_cerulianites",
-            () -> new NullPlantBlock(plant(MapColor.COLOR_CYAN)), FLORA_ITEMS);
+            () -> new NullPlantBlock(plant(MapColor.COLOR_CYAN).sound(ModSoundTypes.NULLGRASS)), FLORA_ITEMS);
     public static final DeferredBlock<NullPlantBlock> IVORY_FIDDLEHEAD = reg("ivory_fiddlehead",
-            () -> new NullPlantBlock(plant(MapColor.SNOW)), FLORA_ITEMS);
+            () -> new NullPlantBlock(plant(MapColor.SNOW).sound(ModSoundTypes.NULLGRASS)), FLORA_ITEMS);
     public static final DeferredBlock<PinkPetalsBlock> CELESTINE_FLOWERS = reg("celestine_flowers",
             () -> new PinkPetalsBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.PINK_PETALS).mapColor(MapColor.COLOR_PURPLE)), FLORA_ITEMS);
     public static final DeferredBlock<LinenBlock> LINEN = regNoItem("linen",
             () -> new LinenBlock(BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_LIGHT_BLUE).noCollission().randomTicks()
                     .instabreak().sound(SoundType.CROP).pushReaction(PushReaction.DESTROY)));
     public static final DeferredBlock<NullPlantBlock> WILD_LINEN = reg("wild_linen",
-            () -> new NullPlantBlock(plant(MapColor.COLOR_LIGHT_GREEN)), FLORA_ITEMS);
+            () -> new NullPlantBlock(plant(MapColor.COLOR_LIGHT_GREEN).sound(ModSoundTypes.NULLGRASS)), FLORA_ITEMS);
     public static final DeferredBlock<HayBlock> LINEN_HALE = reg("linen_hale",
             () -> new HayBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.HAY_BLOCK)), FLORA_ITEMS);
 
@@ -202,7 +202,7 @@ public final class ModBlocks {
 
 
     public static final DeferredBlock<ViridianLeavesResinBlock> VIRIDIAN_LEAVES_RESIN = reg("viridian_leaves_resin",
-            () -> new ViridianLeavesResinBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_LEAVES)), FLORA_ITEMS);
+            () -> new ViridianLeavesResinBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_LEAVES).sound(ModSoundTypes.NULLGRASS)), FLORA_ITEMS);
     public static final DeferredBlock<ViridianResinHangingBlock> VIRIDIAN_RESIN_HANGING = reg("viridian_resin_hanging",
             () -> new ViridianResinHangingBlock(BlockBehaviour.Properties.of().mapColor(MapColor.GOLD).noCollission()
                     .strength(0.3F).sound(SoundType.HONEY_BLOCK).noOcclusion().randomTicks().pushReaction(PushReaction.DESTROY)), FLORA_ITEMS);
@@ -216,7 +216,7 @@ public final class ModBlocks {
                         .randomTicks().instabreak().sound(SoundType.CROP).pushReaction(PushReaction.DESTROY)), FLORA_ITEMS
         );
     public static final DeferredBlock<GildedMushroomBlock> GILDED_MUSHROOM = reg("gilded_mushroom",
-            () -> new GildedMushroomBlock(plant(MapColor.GOLD)),
+            () -> new GildedMushroomBlock(plant(MapColor.GOLD).sound(ModSoundTypes.NULLGRASS)),
             b -> new ItemNameBlockItem(b, new Item.Properties().food(new FoodProperties.Builder().nutrition(2).saturationModifier(0.3F).build())),
             FLORA_ITEMS);
 
@@ -240,22 +240,22 @@ public final class ModBlocks {
         ///STONESETS
             //NULLSLATE
     public static final DeferredBlock<Block> NULLSLATE_BRICKS = reg("nullslate_bricks",
-            () -> new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.STONE_BRICKS).mapColor(MapColor.COLOR_GRAY)), TERRAIN_ITEMS);
+            () -> new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.STONE_BRICKS).mapColor(MapColor.COLOR_GRAY).sound(ModSoundTypes.NULLSLATE)), TERRAIN_ITEMS);
     public static final DeferredBlock<Block> NULLSLATE_BRICKS_CRACKED = reg("nullslate_bricks_cracked",
-            () -> new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.CRACKED_STONE_BRICKS).mapColor(MapColor.COLOR_GRAY)), TERRAIN_ITEMS);
+            () -> new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.CRACKED_STONE_BRICKS).mapColor(MapColor.COLOR_GRAY).sound(ModSoundTypes.NULLSLATE)), TERRAIN_ITEMS);
     public static final DeferredBlock<Block> NULLSLATE_SMALL_BRICKS = reg("nullslate_small_bricks",
-            () -> new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.STONE_BRICKS).mapColor(MapColor.COLOR_GRAY)), TERRAIN_ITEMS);
+            () -> new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.STONE_BRICKS).mapColor(MapColor.COLOR_GRAY).sound(ModSoundTypes.NULLSLATE)), TERRAIN_ITEMS);
     public static final DeferredBlock<Block> NULLSLATE_POLISHED = reg("nullslate_polished",
-            () -> new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.POLISHED_ANDESITE).mapColor(MapColor.COLOR_GRAY)), TERRAIN_ITEMS);
+            () -> new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.POLISHED_ANDESITE).mapColor(MapColor.COLOR_GRAY).sound(ModSoundTypes.NULLSLATE)), TERRAIN_ITEMS);
     public static final DeferredBlock<RotatedPillarBlock> NULLSLATE_PILLAR = reg("nullslate_pillar",
-            () -> new RotatedPillarBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.STONE_BRICKS).mapColor(MapColor.COLOR_GRAY)), TERRAIN_ITEMS);
+            () -> new RotatedPillarBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.STONE_BRICKS).mapColor(MapColor.COLOR_GRAY).sound(ModSoundTypes.NULLSLATE)), TERRAIN_ITEMS);
     public static final StoneVariants NULLSLATE_VARIANTS = variants("nullslate", NULLSLATE);
     public static final StoneVariants NULLSLATE_BRICKS_VARIANTS = variants("nullslate_bricks", NULLSLATE_BRICKS);
     public static final StoneVariants NULLSLATE_SMALL_BRICKS_VARIANTS = variants("nullslate_small_bricks", NULLSLATE_SMALL_BRICKS);
     public static final StoneVariants NULLSLATE_COBBLED_VARIANTS = variants("nullslate_cobbled", NULLSLATE_COBBLED);
         //NULLMARBLE
     public static final DeferredBlock<Block> NULLMARBLE_BRICKS = reg("nullmarble_bricks",
-            () -> new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.STONE_BRICKS).mapColor(MapColor.QUARTZ)), TERRAIN_ITEMS);
+            () -> new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.STONE_BRICKS).mapColor(MapColor.QUARTZ).sound(ModSoundTypes.NULLSLATE)), TERRAIN_ITEMS);
     public static final StoneVariants NULLMARBLE_VARIANTS = variants("nullmarble", NULLMARBLE);
     public static final StoneVariants NULLMARBLE_BRICKS_VARIANTS = variants("nullmarble_bricks", NULLMARBLE_BRICKS);
 
