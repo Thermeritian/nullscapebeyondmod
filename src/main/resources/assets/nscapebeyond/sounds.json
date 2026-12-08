@@ -311,6 +311,11 @@
     ]
   },
 
+  "entity.mull.death": { "sounds": ["nscapebeyond:entity/mull/mull_death"] },
+  "entity.mull.hurt":  { "sounds": ["nscapebeyond:entity/mull/mull_hurt_1", "nscapebeyond:entity/mull/mull_hurt_2"] },
+  "entity.mull.idle":  { "sounds": ["nscapebeyond:entity/mull/mull_idle_1", "nscapebeyond:entity/mull/mull_idle_2", "nscapebeyond:entity/mull/mull_idle_3"] },
+  "entity.mull.step":  { "sounds": ["nscapebeyond:entity/mull/mull_step_1", "nscapebeyond:entity/mull/mull_step_2", "nscapebeyond:entity/mull/mull_step_3", "nscapebeyond:entity/mull/mull_step_4"] },
+
   "block.nullgrass.break": {
     "subtitle": "subtitles.block.generic.break",
     "sounds": [

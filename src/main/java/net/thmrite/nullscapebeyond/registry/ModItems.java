@@ -68,7 +68,8 @@ public final class ModItems {
     public static final DeferredItem<Item> PALE_SALT = ITEMS.registerSimpleItem("pale_salt");
     public static final DeferredItem<Item> LINEN = ITEMS.registerSimpleItem("linen");
     public static final DeferredItem<Item> EMBERQUILL = ITEMS.register("emberquill", () -> new Item(new Item.Properties()));
-
+    public static final DeferredItem<Item> MULL_HORN = ITEMS.register("mull_horn", () -> new Item(new Item.Properties()));
+    
     //seeds
     public static final DeferredItem<Item> LINEN_SEEDS = ITEMS.register("linen_seeds",
             () -> new ItemNameBlockItem(ModBlocks.LINEN.get(), new Item.Properties()));
@@ -89,6 +90,10 @@ public final class ModItems {
                     .effect(() -> new MobEffectInstance(MobEffects.HUNGER, 600, 0), 0.3F).build())));
     public static final DeferredItem<Item> COOKED_HAM = ITEMS.register("cooked_ham", () -> new Item(new Item.Properties().food(
             new FoodProperties.Builder().nutrition(6).saturationModifier(0.6F).build())));
+    public static final DeferredItem<Item> RAW_MULL_BEEF = ITEMS.register("raw_mull_beef", () -> new Item(new Item.Properties().food(
+            new FoodProperties.Builder().nutrition(3).saturationModifier(0.3F).build())));
+    public static final DeferredItem<Item> MULL_SKEWER = ITEMS.register("mull_skewer", () -> new Item(new Item.Properties().food(
+            new FoodProperties.Builder().nutrition(8).saturationModifier(0.8F).build())));
 
     //tools
     public static final DeferredItem<MartBucketItem> MART_BUCKET =
@@ -105,6 +110,8 @@ public final class ModItems {
             () -> new DeferredSpawnEggItem(ModEntities.RAZORBLOOM, 0xE0457B, 0x3B2A5C, new Item.Properties()));
     public static final DeferredItem<DeferredSpawnEggItem> CHIRPER_SPAWN_EGG = ITEMS.register("chirper_spawn_egg",
             () -> new DeferredSpawnEggItem(ModEntities.CHIRPER, 0xFF2400, 0xCC5500, new Item.Properties()));
+    public static final DeferredItem<DeferredSpawnEggItem> MULL_SPAWN_EGG = ITEMS.register("mull_spawn_egg",
+            () -> new DeferredSpawnEggItem(ModEntities.MULL, 0x8C6A4A, 0xE8DCC4, new Item.Properties()));
 
     private ModItems() {}
 }

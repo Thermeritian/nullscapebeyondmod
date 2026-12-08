@@ -1,0 +1,1 @@
+{ "type": "minecraft:smoking", "category": "food", "ingredient": { "item": "nscapebeyond:raw_mull_beef" }, "result": { "id": "nscapebeyond:mull_skewer" }, "experience": 0.35, "cookingtime": 100 }

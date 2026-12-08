@@ -79,5 +79,13 @@ public final class ModEntities {
                     .clientTrackingRange(10)
                     .build(NullscapeBeyond.MODID + ":chirper"));
 
+    //Mull
+    public static final DeferredHolder<EntityType<?>, EntityType<MullEntity>> MULL = ENTITIES.register("mull",
+            () -> EntityType.Builder.of(MullEntity::new, MobCategory.CREATURE)
+                    .sized(0.9F, 1.5F)      // ajuste ao tamanho real do modelo
+                    .eyeHeight(1.3F)
+                    .clientTrackingRange(10)
+                    .build(NullscapeBeyond.MODID + ":mull"));
+
     private ModEntities() {}
 }

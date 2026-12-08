@@ -68,6 +68,12 @@ public class ModSounds {
     public static final DeferredHolder<SoundEvent, SoundEvent> CHIRPER_IDLE  = register("entity.chirper.idle");
     public static final DeferredHolder<SoundEvent, SoundEvent> CHIRPER_STEP  = register("entity.chirper.step");
 
+    //Mull
+    public static final DeferredHolder<SoundEvent, SoundEvent> MULL_DEATH = register("entity.mull.death");
+    public static final DeferredHolder<SoundEvent, SoundEvent> MULL_HURT  = register("entity.mull.hurt");
+    public static final DeferredHolder<SoundEvent, SoundEvent> MULL_IDLE  = register("entity.mull.idle");
+    public static final DeferredHolder<SoundEvent, SoundEvent> MULL_STEP  = register("entity.mull.step");
+
     //PROJECTILES
     // WATER JOLT
     public static final DeferredHolder<SoundEvent, SoundEvent> WATER_JOLT_HIT = register("entity.water_jolt.hit");

@@ -308,9 +308,11 @@
   "item.nscapebeyond.razorbloom_spawn_egg": "Razorbloom Spawn Egg",
   "item.nscapebeyond.chirper_spawn_egg": "Chirper Spawn Egg",
 
-
-
-
+  "entity.nscapebeyond.mull": "Mull",
+  "item.nscapebeyond.raw_mull_beef": "Raw Mull Beef",
+  "item.nscapebeyond.mull_skewer": "Mull Skewer",
+  "item.nscapebeyond.mull_horn": "Mull Horn",
+  "item.nscapebeyond.mull_spawn_egg": "Mull Spawn Egg",
 
   "item.nscapebeyond.charger_boots": "Charger Boots",
   "item.nscapebeyond.charger_boots.flavor": "graaahhh",
