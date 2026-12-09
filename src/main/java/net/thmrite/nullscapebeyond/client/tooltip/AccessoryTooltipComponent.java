@@ -12,19 +12,20 @@ import net.minecraft.client.resources.language.I18n;
 import net.minecraft.network.chat.Component;
 import net.minecraft.network.chat.Style;
 import net.minecraft.util.FormattedCharSequence;
+import net.minecraft.util.Mth;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.item.ItemStack;
 import net.thmrite.nullscapebeyond.accessory.TooltipAccessory;
 import net.thmrite.nullscapebeyond.client.ModKeybinds;
+import com.mojang.blaze3d.vertex.PoseStack;
+import com.mojang.math.Axis;
+import net.minecraft.Util;
+import net.minecraft.client.renderer.LightTexture;
+import net.minecraft.client.renderer.entity.ItemRenderer;
+import net.minecraft.client.renderer.texture.OverlayTexture;
+import net.minecraft.client.resources.model.BakedModel;
+import net.minecraft.world.item.ItemDisplayContext;
 
-/**
- * Layout (top to bottom):
- *   NAME (accent colour)  flavour (small, gray, italic; class accessories only)
- *   Slot: X
- *   ------------------------------------------------
- *   [viewport]  description (wrapped)
- *   FOOTER (mod name, italic blue)
- */
 public final class AccessoryTooltipComponent implements ClientTooltipComponent {
     private static final int PREVIEW_W = 44, PREVIEW_H = 64, GAP = 6, TEXT_W = 140;
     private static final float FLAVOR_SCALE = 0.75f;
@@ -78,6 +79,28 @@ public final class AccessoryTooltipComponent implements ClientTooltipComponent {
         return width;
     }
 
+    private void renderSpinningItem(GuiGraphics g, int x, int y) {
+        Minecraft mc = Minecraft.getInstance();
+        ItemRenderer renderer = mc.getItemRenderer();
+        BakedModel model = renderer.getModel(stack, mc.level, null, 0);
+
+        long time = Util.getMillis();
+        float spin = (time % 4000L) / 4000f * 360f;
+        float bob = Mth.sin(time / 450f) * 2.5f;
+
+        PoseStack pose = g.pose();
+        pose.pushPose();
+        pose.translate(x + PREVIEW_W / 2f, y + PREVIEW_H / 2f + bob, 150f);
+        pose.scale(56f, -56f, 56f);                       // ground-sized items are half a block wide: scale up to fill the box
+        pose.mulPose(Axis.YP.rotationDegrees(spin));
+        com.mojang.blaze3d.platform.Lighting.setupFor3DItems(); // shaded sides, so the thickness is visible
+        renderer.render(stack, ItemDisplayContext.GROUND, false, pose, g.bufferSource(),
+                LightTexture.FULL_BRIGHT, OverlayTexture.NO_OVERLAY, model);
+        g.flush();
+        pose.popPose();
+    }
+
+
     @Override
     public void renderImage(Font font, int x, int y, GuiGraphics g) {
         // Header
@@ -99,15 +122,20 @@ public final class AccessoryTooltipComponent implements ClientTooltipComponent {
 
         // Body: viewport + description
         int by = sepY + 1 + 5;
-        LivingEntity preview = PreviewDummy.get(stack, accessory.tooltipSlot());
-        if (preview != null) {
-            // Same trick as the inventory screen: the dummy looks at the real cursor (GUI-scaled coordinates).
-            Minecraft mc = Minecraft.getInstance();
-            double mouseX = mc.mouseHandler.xpos() * mc.getWindow().getGuiScaledWidth() / mc.getWindow().getScreenWidth();
-            double mouseY = mc.mouseHandler.ypos() * mc.getWindow().getGuiScaledHeight() / mc.getWindow().getScreenHeight();
-            InventoryScreen.renderEntityInInventoryFollowsMouse(g, x, by, x + PREVIEW_W, by + PREVIEW_H,
-                    28, 0.0625f, (float) mouseX, (float) mouseY, preview);
+        if (!accessory.hasWornModel()) {
+            renderSpinningItem(g, x, by);
+        } else {
+            LivingEntity preview = PreviewDummy.get(stack, accessory.tooltipSlot());
+            if (preview != null) {
+                // Same trick as the inventory screen: the dummy looks at the real cursor (GUI-scaled coordinates).
+                Minecraft mc = Minecraft.getInstance();
+                double mouseX = mc.mouseHandler.xpos() * mc.getWindow().getGuiScaledWidth() / mc.getWindow().getScreenWidth();
+                double mouseY = mc.mouseHandler.ypos() * mc.getWindow().getGuiScaledHeight() / mc.getWindow().getScreenHeight();
+                InventoryScreen.renderEntityInInventoryFollowsMouse(g, x, by, x + PREVIEW_W, by + PREVIEW_H,
+                        28, 0.0625f, (float) mouseX, (float) mouseY, preview);
+            }
         }
+
         int tx = x + PREVIEW_W + GAP;
         for (int i = 0; i < description.size(); i++) {
             g.drawString(font, description.get(i), tx, by + i * lh, 0xFFFFFFFF, true);

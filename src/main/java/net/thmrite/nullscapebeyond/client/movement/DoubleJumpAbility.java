@@ -1,11 +1,8 @@
 package net.thmrite.nullscapebeyond.client.movement;
 
 import net.minecraft.client.player.LocalPlayer;
-import net.minecraft.sounds.SoundEvent;
-import net.minecraft.sounds.SoundSource;
 import net.minecraft.world.phys.Vec3;
-import net.thmrite.nullscapebeyond.attribute.ModAttributes;
-import net.thmrite.nullscapebeyond.registry.ModSounds;
+import net.thmrite.nullscapebeyond.registry.ModAttributes;
 
 public final class DoubleJumpAbility implements MovementAbility {
     @Override

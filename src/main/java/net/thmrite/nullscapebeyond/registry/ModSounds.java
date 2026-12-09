@@ -38,6 +38,8 @@ public class ModSounds {
     public static final DeferredHolder<SoundEvent, SoundEvent> CHARGER_BONK   = register("charger_bonk");
     public static final DeferredHolder<SoundEvent, SoundEvent> SHIELD_BASH    = register("shield_bash");
 
+    //Bell
+    public static final DeferredHolder<SoundEvent, SoundEvent> POCKET_BELL_RING = register("pocket_bell_ring");
 
 
     //ENTITIES

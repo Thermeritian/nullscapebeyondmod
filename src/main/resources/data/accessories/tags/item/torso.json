@@ -1,5 +1,7 @@
 {
   "values": [
-    "nscapebeyond:glider_kit"
+    "nscapebeyond:glider_kit",
+    "nscapebeyond:apron",
+    "nscapebeyond:shadow_cloak"
   ]
 }

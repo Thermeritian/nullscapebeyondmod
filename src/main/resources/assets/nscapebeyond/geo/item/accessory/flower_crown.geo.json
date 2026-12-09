@@ -1,0 +1,39 @@
+{
+	"format_version": "1.12.0",
+	"minecraft:geometry": [
+		{
+			"description": {
+				"identifier": "geometry.unknown",
+				"texture_width": 64,
+				"texture_height": 64,
+				"visible_bounds_width": 2,
+				"visible_bounds_height": 3.5,
+				"visible_bounds_offset": [0, 1.25, 0]
+			},
+			"bones": [
+				{
+					"name": "bipedHead",
+					"pivot": [0, 24, 0]
+				},
+				{
+					"name": "armorHead",
+					"parent": "bipedHead",
+					"pivot": [0, 24, 0],
+					"cubes": [
+						{"origin": [-4, 24, -4], "size": [8, 8, 8], "inflate": 0.6, "uv": [0, 0]},
+						{"origin": [-4, 25.1, -4], "size": [8, 8, 8], "inflate": 0.65, "pivot": [0, 29.1, 0], "rotation": [0, 2, 0], "uv": [0, 16]},
+						{"origin": [-4, 26.1, -4], "size": [8, 8, 8], "inflate": 0.7, "pivot": [0, 30.1, 0], "rotation": [0, -3, 0], "uv": [0, 32]},
+						{"origin": [1, 29.6, -4.2], "size": [2, 2, 0], "pivot": [2, 31.6, -4.2], "rotation": [-35, 0, 0], "uv": [32, 9]},
+						{"origin": [-4, 29.6, -4.2], "size": [2, 2, 0], "pivot": [-3, 31.6, -4.2], "rotation": [-35, 0, 0], "uv": [32, 9]},
+						{"origin": [3.2, 29.6, 1], "size": [2, 2, 0], "pivot": [4.2, 31.6, 1], "rotation": [0, -90, -35], "uv": [32, 9]},
+						{"origin": [3.2, 29.6, -3], "size": [2, 2, 0], "pivot": [4.2, 31.6, -3], "rotation": [0, -90, -35], "uv": [32, 9]},
+						{"origin": [-3, 29.6, 4.2], "size": [2, 2, 0], "pivot": [-2, 31.6, 4.2], "rotation": [145, 0, 180], "uv": [32, 9]},
+						{"origin": [0, 29.6, 4.2], "size": [2, 2, 0], "pivot": [1, 31.6, 4.2], "rotation": [145, 0, 180], "uv": [32, 9]},
+						{"origin": [-5.2, 29.6, -2], "size": [2, 2, 0], "pivot": [-4.2, 31.6, -2], "rotation": [0, 90, 35], "uv": [32, 9]},
+						{"origin": [-5.2, 29.6, 3], "size": [2, 2, 0], "pivot": [-4.2, 31.6, 3], "rotation": [0, 90, 35], "uv": [32, 9]}
+					]
+				}
+			]
+		}
+	]
+}

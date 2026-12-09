@@ -26,6 +26,8 @@ public class GeoAccessoryRenderer implements AccessoryRenderer {
                                                 float limbSwing, float limbSwingAmount, float partialTicks,
                                                 float ageInTicks, float netHeadYaw, float headPitch) {
         if (!(model instanceof HumanoidModel<?> humanoid) || !(stack.getItem() instanceof GeoAccessoryItem item)) return;
+        if (!item.hasWornModel()) return;
+
 
         LivingEntity wearer = reference.entity();
         HumanoidModel<?> provided = GeoRenderProvider.of(stack)

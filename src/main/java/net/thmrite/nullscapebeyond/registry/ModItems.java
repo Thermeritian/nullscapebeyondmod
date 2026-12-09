@@ -47,11 +47,30 @@ public final class ModItems {
             ITEMS.register("ninja_belt", () -> new ClassSensitiveAccessory(new Item.Properties().stacksTo(1), "extra", "ninja_belt"));
     public static final DeferredItem<NormalAccessory> PROPELLER_HAT =
             ITEMS.register("propeller_hat", () -> new NormalAccessory(new Item.Properties().stacksTo(1), "head", "propeller_hat"));
+    public static final DeferredItem<NormalAccessory> MONOCLE =
+            ITEMS.register("monocle", () -> new NormalAccessory(new Item.Properties().stacksTo(1), "head", "monocle"));
+    public static final DeferredItem<NormalAccessory> FLOWER_CROWN =
+            ITEMS.register("flower_crown", () -> new NormalAccessory(new Item.Properties().stacksTo(1), "head", "flower_crown"));
+    public static final DeferredItem<NormalAccessory> AVIATOR_GLASSES =
+            ITEMS.register("aviator_glasses", () -> new NormalAccessory(new Item.Properties().stacksTo(1), "head", "aviator_glasses"));
+    public static final DeferredItem<NormalAccessory> APRON =
+            ITEMS.register("apron", () -> new NormalAccessory(new Item.Properties().stacksTo(1), "torso", "apron"));
+    public static final DeferredItem<NormalAccessory> SHADOW_CLOAK =
+            ITEMS.register("shadow_cloak", () -> new NormalAccessory(new Item.Properties().stacksTo(1), "torso", "shadow_cloak"));
+    public static final DeferredItem<NormalAccessory> RESERVE_CANTEEN =
+            ITEMS.register("reserve_canteen", () -> new NormalAccessory(new Item.Properties().stacksTo(1), "extra", "reserve_canteen"));
+    public static final DeferredItem<NormalAccessory> POCKET_BELL =
+            ITEMS.register("pocket_bell", () -> new NormalAccessory(new Item.Properties().stacksTo(1), "extra", "pocket_bell"));
+    public static final DeferredItem<NormalAccessory> HOARDING_BAG =
+            ITEMS.register("hoarding_bag", () -> new NormalAccessory(new Item.Properties().stacksTo(1), "extra", "hoarding_bag"));
 
     //add everything in here
     public static List<GeoAccessoryItem> geoAccessories() {
-        return List.of(CHARGER_BOOTS.get(), DIVER_HELMET.get(), WANTED_HAT.get(), GLIDER_KIT.get(),
-                ORB.get(), SHARK_TAIL.get(), NINJA_BELT.get(), PROPELLER_HAT.get());
+        return List.of(
+                CHARGER_BOOTS.get(), DIVER_HELMET.get(), WANTED_HAT.get(), GLIDER_KIT.get(),
+                ORB.get(), SHARK_TAIL.get(), NINJA_BELT.get(), PROPELLER_HAT.get(), MONOCLE.get(),
+                FLOWER_CROWN.get(), AVIATOR_GLASSES.get(), APRON.get(), SHADOW_CLOAK.get(),
+                RESERVE_CANTEEN.get(), POCKET_BELL.get(), HOARDING_BAG.get());
     }
 
 

@@ -1,4 +1,4 @@
-package net.thmrite.nullscapebeyond.attribute;
+package net.thmrite.nullscapebeyond.registry;
 
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.world.entity.EntityType;

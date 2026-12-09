@@ -17,22 +17,22 @@ public class ModCreativeTabs {
                     .title(Component.translatable("itemGroup.nscapebeyond.accessories"))
                     .icon(() -> new ItemStack(ModItems.ORB.get()))
                     .displayItems((params, output) -> {
-                        output.accept(ModItems.ORB.get());
-                        output.accept(ModItems.PROPELLER_HAT.get());
-                        output.accept(ModItems.SHARK_TAIL.get());
-                        output.accept(ModItems.NINJA_BELT.get());
-
-                    })
-                    .build());
-
-    public static final DeferredHolder<CreativeModeTab, CreativeModeTab> CLASS_ACCESSORIES =
-            TABS.register("class_accessories", () -> CreativeModeTab.builder()
-                    .title(Component.translatable("itemGroup.nscapebeyond.class_accessories"))
-                    .icon(() -> new ItemStack(ModItems.DIVER_HELMET.get()))
-                    .displayItems((params, output) -> {
                         output.accept(ModItems.DIVER_HELMET.get());
                         output.accept(ModItems.CHARGER_BOOTS.get());
                         output.accept(ModItems.GLIDER_KIT.get());
+                        output.accept(ModItems.ORB.get());
+                        output.accept(ModItems.PROPELLER_HAT.get());
+                        output.accept(ModItems.HOARDING_BAG.get());
+                        output.accept(ModItems.RESERVE_CANTEEN.get());
+                        output.accept(ModItems.AVIATOR_GLASSES.get());
+                        output.accept(ModItems.SHADOW_CLOAK.get());
+                        output.accept(ModItems.POCKET_BELL.get());
+                        output.accept(ModItems.MONOCLE.get());
+                        output.accept(ModItems.APRON.get());
+                        output.accept(ModItems.FLOWER_CROWN.get());
+                        output.accept(ModItems.SHARK_TAIL.get());
+                        output.accept(ModItems.NINJA_BELT.get());
+
                     })
                     .build());
     public static final DeferredHolder<CreativeModeTab, CreativeModeTab> TOOLS =

@@ -17,6 +17,10 @@ public final class ModParticles {
             PARTICLES.register("viridian_resin_drip", () -> new SimpleParticleType(false));
     public static final DeferredHolder<ParticleType<?>, SimpleParticleType> RAZORFEATHER =
             PARTICLES.register("razorfeather", () -> new SimpleParticleType(false));
+    public static final DeferredHolder<ParticleType<?>, SimpleParticleType> FLOWER_PETAL =
+            PARTICLES.register("flower_crown_petal", () -> new SimpleParticleType(false));
+    public static final DeferredHolder<ParticleType<?>, SimpleParticleType> CLOAK_PART =
+            PARTICLES.register("shadow_cloak_part", () -> new SimpleParticleType(false));
 
     private ModParticles() {}
 }

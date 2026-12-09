@@ -3,7 +3,7 @@ package net.thmrite.nullscapebeyond;
 import net.minecraft.world.level.block.entity.BlockEntityType;
 import net.neoforged.neoforge.event.BlockEntityTypeAddBlocksEvent;
 import net.thmrite.nullscapebeyond.attribute.ClassAttributes;
-import net.thmrite.nullscapebeyond.attribute.ModAttributes;
+import net.thmrite.nullscapebeyond.registry.ModAttributes;
 import net.thmrite.nullscapebeyond.registry.*;
 import org.slf4j.Logger;
 

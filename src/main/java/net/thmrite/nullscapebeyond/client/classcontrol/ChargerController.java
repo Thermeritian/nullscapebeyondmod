@@ -40,7 +40,7 @@ import net.thmrite.nullscapebeyond.registry.ModTags;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.entity.ai.attributes.AttributeInstance;
 import net.minecraft.world.entity.ai.attributes.AttributeModifier;
-import net.thmrite.nullscapebeyond.attribute.ModAttributes;
+import net.thmrite.nullscapebeyond.registry.ModAttributes;
 import io.wispforest.accessories.api.AccessoriesCapability;
 import net.minecraft.client.Minecraft;
 import net.thmrite.nullscapebeyond.registry.ModItems;

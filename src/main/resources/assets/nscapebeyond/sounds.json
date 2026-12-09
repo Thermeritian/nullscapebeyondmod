@@ -131,6 +131,9 @@
       "nscapebeyond:block/nullstone/nullstone_run11"
     ]
   },
+
+  "pocket_bell_ring": { "sounds": [ "nscapebeyond:entity/bell/bell_ring" ] },
+
   "block.gift.collect": {
     "sounds": [
       "nscapebeyond:block/gift/gift_collect"

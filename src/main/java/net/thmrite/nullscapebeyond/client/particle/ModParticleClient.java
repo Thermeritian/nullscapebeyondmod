@@ -15,5 +15,7 @@ public final class ModParticleClient {
     @SubscribeEvent
     static void registerProviders(RegisterParticleProvidersEvent event) {
         event.registerSpecial(ModParticles.VIRIDIAN_RESIN_DRIP.get(), new ResinDripParticle.Provider());
+        event.registerSpriteSet(ModParticles.FLOWER_PETAL.get(), sprites -> new FallingBitParticle.Provider(sprites, 0.04f, 0.12f));
+        event.registerSpriteSet(ModParticles.CLOAK_PART.get(), sprites -> new FallingBitParticle.Provider(sprites, 0.06f, 0.14f));
     }
 }

@@ -8,7 +8,7 @@ import net.minecraft.world.entity.ai.attributes.Attributes;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.phys.Vec3;
-import net.thmrite.nullscapebeyond.attribute.ModAttributes;
+import net.thmrite.nullscapebeyond.registry.ModAttributes;
 
 public final class GroundControlController implements MovementController {
     private static final double INPUT_SCALE = 0.98;

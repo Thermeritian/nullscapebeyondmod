@@ -15,6 +15,10 @@ public interface TooltipAccessory {
         return true;
     }
 
+    default boolean hasWornModel() {
+        return true;
+    }
+
     //Get Description based on Class Accessory
     @Nullable
     default String descriptionVariant(@Nullable Player viewer) {

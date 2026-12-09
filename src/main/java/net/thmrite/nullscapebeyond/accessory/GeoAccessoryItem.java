@@ -37,6 +37,16 @@ public abstract class GeoAccessoryItem extends AccessoryItem implements GeoItem,
         SingletonGeoAnimatable.registerSyncedAnimatable(this);
     }
 
+    protected ResourceLocation modelFile() {
+        return ResourceLocation.fromNamespaceAndPath(NullscapeBeyond.MODID, "geo/item/accessory/" + model + ".geo.json");
+    }
+
+    @Override
+    public boolean hasWornModel() {
+        return GeckoLibCache.getBakedModels().containsKey(modelFile());
+    }
+
+
     @Override
     public String tooltipSlot() {
         return slot;
