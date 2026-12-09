@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "half=lower": {
+      "model": "nscapebeyond:block/flareblossom_head"
+    },
+    "half=upper": {
+      "model": "nscapebeyond:block/flareblossom_top"
+    }
+  }
+}

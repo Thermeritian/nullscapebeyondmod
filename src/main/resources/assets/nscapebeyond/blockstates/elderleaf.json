@@ -1,0 +1,132 @@
+{
+  "variants": {
+    "part=bottom,rot=0": {
+      "model": "nscapebeyond:block/elderleaf_bottom_0"
+    },
+    "part=middle,rot=0": [
+      {
+        "model": "nscapebeyond:block/elderleaf_middle_0_0"
+      },
+      {
+        "model": "nscapebeyond:block/elderleaf_middle_1_0"
+      }
+    ],
+    "part=top,rot=0": {
+      "model": "nscapebeyond:block/elderleaf_top_0"
+    },
+    "part=bottom,rot=1": {
+      "model": "nscapebeyond:block/elderleaf_bottom_1"
+    },
+    "part=middle,rot=1": [
+      {
+        "model": "nscapebeyond:block/elderleaf_middle_0_1"
+      },
+      {
+        "model": "nscapebeyond:block/elderleaf_middle_1_1"
+      }
+    ],
+    "part=top,rot=1": {
+      "model": "nscapebeyond:block/elderleaf_top_1"
+    },
+    "part=bottom,rot=2": {
+      "model": "nscapebeyond:block/elderleaf_bottom_2"
+    },
+    "part=middle,rot=2": [
+      {
+        "model": "nscapebeyond:block/elderleaf_middle_0_2"
+      },
+      {
+        "model": "nscapebeyond:block/elderleaf_middle_1_2"
+      }
+    ],
+    "part=top,rot=2": {
+      "model": "nscapebeyond:block/elderleaf_top_2"
+    },
+    "part=bottom,rot=3": {
+      "model": "nscapebeyond:block/elderleaf_bottom_3"
+    },
+    "part=middle,rot=3": [
+      {
+        "model": "nscapebeyond:block/elderleaf_middle_0_3"
+      },
+      {
+        "model": "nscapebeyond:block/elderleaf_middle_1_3"
+      }
+    ],
+    "part=top,rot=3": {
+      "model": "nscapebeyond:block/elderleaf_top_3"
+    },
+    "part=bottom,rot=4": {
+      "model": "nscapebeyond:block/elderleaf_bottom_0",
+      "y": 90
+    },
+    "part=middle,rot=4": [
+      {
+        "model": "nscapebeyond:block/elderleaf_middle_0_0",
+        "y": 90
+      },
+      {
+        "model": "nscapebeyond:block/elderleaf_middle_1_0",
+        "y": 90
+      }
+    ],
+    "part=top,rot=4": {
+      "model": "nscapebeyond:block/elderleaf_top_0",
+      "y": 90
+    },
+    "part=bottom,rot=5": {
+      "model": "nscapebeyond:block/elderleaf_bottom_1",
+      "y": 90
+    },
+    "part=middle,rot=5": [
+      {
+        "model": "nscapebeyond:block/elderleaf_middle_0_1",
+        "y": 90
+      },
+      {
+        "model": "nscapebeyond:block/elderleaf_middle_1_1",
+        "y": 90
+      }
+    ],
+    "part=top,rot=5": {
+      "model": "nscapebeyond:block/elderleaf_top_1",
+      "y": 90
+    },
+    "part=bottom,rot=6": {
+      "model": "nscapebeyond:block/elderleaf_bottom_2",
+      "y": 90
+    },
+    "part=middle,rot=6": [
+      {
+        "model": "nscapebeyond:block/elderleaf_middle_0_2",
+        "y": 90
+      },
+      {
+        "model": "nscapebeyond:block/elderleaf_middle_1_2",
+        "y": 90
+      }
+    ],
+    "part=top,rot=6": {
+      "model": "nscapebeyond:block/elderleaf_top_2",
+      "y": 90
+    },
+    "part=bottom,rot=7": {
+      "model": "nscapebeyond:block/elderleaf_bottom_3",
+      "y": 90
+    },
+    "part=middle,rot=7": [
+      {
+        "model": "nscapebeyond:block/elderleaf_middle_0_3",
+        "y": 90
+      },
+      {
+        "model": "nscapebeyond:block/elderleaf_middle_1_3",
+        "y": 90
+      }
+    ],
+    "part=top,rot=7": {
+      "model": "nscapebeyond:block/elderleaf_top_3",
+      "y": 90
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "half=lower": {
+      "model": "nscapebeyond:block/tall_fern_bottom"
+    },
+    "half=upper": {
+      "model": "nscapebeyond:block/tall_fern_top"
+    }
+  }
+}

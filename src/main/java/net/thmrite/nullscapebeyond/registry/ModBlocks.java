@@ -81,6 +81,7 @@ public final class ModBlocks {
         pot.addPlant(COBALT_MUSHROOM.getId(), POTTED_COBALT_MUSHROOM);
         pot.addPlant(AZURE.sapling.getId(), POTTED_AZURE_SAPLING);
         pot.addPlant(VIRIDIAN.sapling.getId(), POTTED_VIRIDIAN_SAPLING);
+        pot.addPlant(PLUMBELL.getId(), POTTED_PLUMBELL);
     }
 
     /////////BLOCKS
@@ -105,11 +106,22 @@ public final class ModBlocks {
                             new NullGrassBlock.Plant(ModBlocks.AZURE_GRASS, 6),
                             new NullGrassBlock.Plant(ModBlocks.AZURE_TALL_GRASS, 2),
                             new NullGrassBlock.Plant(ModBlocks.AZURE_CERULIANITES, 1),
-                            new NullGrassBlock.Plant(ModBlocks.IVORY_FIDDLEHEAD, 1))),
+                            new NullGrassBlock.Plant(ModBlocks.IVORY_FIDDLEHEAD, 1)
+                    )),
+
 
             TERRAIN_ITEMS);
     public static final DeferredBlock<NullGrassBlock> VIRIDIAN_GRASS_BLOCK = reg("viridian_grass_block",
-            () -> new NullGrassBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK).mapColor(MapColor.COLOR_LIGHT_GREEN).sound(ModSoundTypes.NULLGRASS)), TERRAIN_ITEMS);
+            () -> new NullGrassBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK).mapColor(MapColor.COLOR_LIGHT_GREEN)
+                    .sound(ModSoundTypes.NULLGRASS),
+                    () -> List.of(
+                            new NullGrassBlock.Plant(ModBlocks.TALL_FERN, 2),
+                            new NullGrassBlock.Plant(ModBlocks.COPPERGRASS, 5),
+                            new NullGrassBlock.Plant(ModBlocks.PLUMBELL, 1),
+                            new NullGrassBlock.Plant(ModBlocks.GOLDCROWN, 2)
+                    )),
+            TERRAIN_ITEMS);
+
     public static final DeferredBlock<NullGrassBlock> SCARLET_GRASS_BLOCK = reg("scarlet_grass_block",
             () -> new NullGrassBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK).mapColor(MapColor.COLOR_RED).sound(ModSoundTypes.NULLGRASS)), TERRAIN_ITEMS);
 
@@ -180,6 +192,22 @@ public final class ModBlocks {
             () -> new NullPlantBlock(plant(MapColor.COLOR_LIGHT_GREEN).sound(ModSoundTypes.NULLGRASS)), FLORA_ITEMS);
     public static final DeferredBlock<HayBlock> LINEN_HALE = reg("linen_hale",
             () -> new HayBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.HAY_BLOCK)), FLORA_ITEMS);
+    public static final DeferredBlock<ElderleafBlock> ELDERLEAF = reg("elderleaf",
+            () -> new ElderleafBlock(plant(MapColor.COLOR_LIGHT_GREEN).sound(ModSoundTypes.NULLGRASS)), FLORA_ITEMS);
+    public static final DeferredBlock<NullPlantBlock> COPPERGRASS = reg("coppergrass",
+            () -> new NullPlantBlock(plant(MapColor.COLOR_ORANGE).replaceable().sound(ModSoundTypes.NULLGRASS)), FLORA_ITEMS);
+    public static final DeferredBlock<DoublePlantBlock> TALL_FERN = reg("tall_fern",
+            () -> new DoublePlantBlock(plant(MapColor.COLOR_GREEN).replaceable().sound(ModSoundTypes.NULLGRASS)),
+            b -> new DoubleHighBlockItem(b, new Item.Properties()), FLORA_ITEMS);
+    public static final DeferredBlock<NullPlantBlock> GOLDCROWN = reg("goldcrown",
+            () -> new NullPlantBlock(plant(MapColor.GOLD).sound(ModSoundTypes.NULLGRASS)), FLORA_ITEMS);
+    public static final DeferredBlock<NullPlantBlock> PLUMBELL = reg("plumbell",
+            () -> new NullPlantBlock(plant(MapColor.COLOR_PINK).sound(ModSoundTypes.NULLGRASS)), FLORA_ITEMS);
+    public static final DeferredBlock<FlowerPotBlock> POTTED_PLUMBELL = potted("plumbell", PLUMBELL);
+    public static final DeferredBlock<FlareblossomBlock> FLAREBLOSSOM = reg("flareblossom",
+            () -> new FlareblossomBlock(BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_PINK).noCollission().instabreak()
+                    .sound(SoundType.SPORE_BLOSSOM).pushReaction(PushReaction.DESTROY)),
+            b -> new DoubleHighBlockItem(b, new Item.Properties()), FLORA_ITEMS);
 
     ////NATURAL BLOCKS (SEA)
     public static final DeferredBlock<RiftweedBlock> RIFTWEED = reg("riftweed",

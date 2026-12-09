@@ -1,0 +1,83 @@
+{
+	"format_version": "1.9.0",
+	"credit": "Made with Blockbench",
+	"ambientocclusion": false,
+	"render_type": "minecraft:cutout",
+	"textures": {
+		"base": "nscapebeyond:block/flareblossom_base",
+		"particle": "nscapebeyond:block/flareblossom_petal",
+		"petal": "nscapebeyond:block/flareblossom_petal",
+		"stamen": "nscapebeyond:block/flareblossom_stamen_bottom"
+	},
+	"elements": [
+		{
+			"from": [0, 0, 0],
+			"to": [16, 1, 16],
+			"shade": false,
+			"faces": {
+				"up": {"uv": [0, 0, 16, 16], "texture": "#base"},
+				"down": {"uv": [0, 0, 16, 16], "texture": "#base"}
+			}
+		},
+		{
+			"from": [0, 1, -8],
+			"to": [16, 1, 8],
+			"shade": false,
+			"rotation": {"angle": 22.5, "axis": "x", "origin": [8, 1, 8]},
+			"faces": {
+				"up": {"uv": [0, 0, 16, 16], "texture": "#petal"},
+				"down": {"uv": [0, 0, 16, 16], "rotation": 180, "texture": "#petal"}
+			}
+		},
+		{
+			"from": [0, 1, 8],
+			"to": [16, 1, 24],
+			"shade": false,
+			"rotation": {"angle": -22.5, "axis": "x", "origin": [8, 1, 8]},
+			"faces": {
+				"up": {"uv": [0, 0, 16, 16], "rotation": 180, "texture": "#petal"},
+				"down": {"uv": [0, 0, 16, 16], "texture": "#petal"}
+			}
+		},
+		{
+			"from": [8, 1, 0],
+			"to": [24, 1, 16],
+			"shade": false,
+			"rotation": {"angle": 22.5, "axis": "z", "origin": [8, 1, 8]},
+			"faces": {
+				"up": {"uv": [0, 0, 16, 16], "rotation": 90, "texture": "#petal"},
+				"down": {"uv": [0, 0, 16, 16], "rotation": 90, "texture": "#petal"}
+			}
+		},
+		{
+			"from": [-8, 1, 0],
+			"to": [8, 1, 16],
+			"shade": false,
+			"rotation": {"angle": -22.5, "axis": "z", "origin": [8, 1, 8]},
+			"faces": {
+				"up": {"uv": [0, 0, 16, 16], "rotation": 270, "texture": "#petal"},
+				"down": {"uv": [0, 0, 16, 16], "rotation": 270, "texture": "#petal"}
+			}
+		},
+		{
+			"from": [0.8, 0, 8],
+			"to": [15.2, 16, 8],
+			"shade": false,
+			"rotation": {"angle": 45, "axis": "y", "origin": [8, 8, 8], "rescale": true},
+			"faces": {
+				"north": {"uv": [0, 0, 16, 16], "texture": "#stamen"},
+				"south": {"uv": [0, 0, 16, 16], "texture": "#stamen"}
+			}
+		},
+		{
+			"from": [0.8, 0, 8],
+			"to": [15.2, 16, 8],
+			"shade": false,
+			"rotation": {"angle": -45, "axis": "y", "origin": [8, 8, 8], "rescale": true},
+			"faces": {
+				"north": {"uv": [0, 0, 16, 16], "texture": "#stamen"},
+				"south": {"uv": [0, 0, 16, 16], "texture": "#stamen"}
+			}
+		}
+	]
+}
