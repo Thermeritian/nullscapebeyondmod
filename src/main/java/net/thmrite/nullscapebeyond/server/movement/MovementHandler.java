@@ -9,6 +9,7 @@ import net.neoforged.fml.common.EventBusSubscriber;
 import net.neoforged.neoforge.client.event.ClientPlayerNetworkEvent;
 import net.neoforged.neoforge.event.tick.PlayerTickEvent;
 import net.thmrite.nullscapebeyond.NullscapeBeyond;
+import net.thmrite.nullscapebeyond.client.classcontrol.*;
 import net.thmrite.nullscapebeyond.client.movement.DoubleJumpAbility;
 import net.thmrite.nullscapebeyond.client.movement.MovementAbility;
 import net.thmrite.nullscapebeyond.client.movement.MovementState;
@@ -22,6 +23,11 @@ public final class MovementHandler {
     );
 
     private MovementHandler() {}
+
+
+    private static boolean classDrivesMovement() {
+        return ChargerController.drivesMovement() || DiverController.drivesMovement() || GliderController.drivesMovement();
+    }
 
     @SubscribeEvent
     public static void onPlayerTick(PlayerTickEvent.Pre event) {

@@ -1,6 +1,6 @@
 package net.thmrite.nullscapebeyond.client.renderer.player;
 
-import net.thmrite.nullscapebeyond.client.classcontrol.DiverController;
+import net.thmrite.nullscapebeyond.client.classcontrol.*;
 import org.joml.Quaternionf;
 
 import com.mojang.blaze3d.vertex.PoseStack;
@@ -56,7 +56,9 @@ public final class DiverTiltRenderer {
     }
 
     private static float tiltDegrees(Player p, float partialTick) {
-        if (p == Minecraft.getInstance().player) return DiverController.visualPitch(partialTick);
+        if (p == Minecraft.getInstance().player) {
+            return GliderController.gliding ? GliderController.visualPitch(partialTick) : DiverController.visualPitch(partialTick);
+        }
         double dx = p.getX() - p.xo, dy = p.getY() - p.yo, dz = p.getZ() - p.zo;
         double horizontal = Math.hypot(dx, dz);
         if (horizontal < 0.05) return 0f;

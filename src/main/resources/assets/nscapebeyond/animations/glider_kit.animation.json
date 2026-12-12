@@ -354,9 +354,6 @@
 				}
 			}
 		},
-		"animation": {
-			"loop": true
-		},
 		"idle_close": {
 			"loop": true,
 			"animation_length": 1,

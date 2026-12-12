@@ -38,6 +38,14 @@ public class ModSounds {
     public static final DeferredHolder<SoundEvent, SoundEvent> CHARGER_BONK   = register("charger_bonk");
     public static final DeferredHolder<SoundEvent, SoundEvent> SHIELD_BASH    = register("shield_bash");
 
+
+    //GLIDER
+    public static final DeferredHolder<SoundEvent, SoundEvent> GLIDER_BONK  = register("glider_bonk");
+    public static final DeferredHolder<SoundEvent, SoundEvent> GLIDER_CLOSE = register("glider_close");
+    public static final DeferredHolder<SoundEvent, SoundEvent> GLIDER_JUMP  = register("glider_jump");
+    public static final DeferredHolder<SoundEvent, SoundEvent> GLIDER_OPEN  = register("glider_open");
+    public static final DeferredHolder<SoundEvent, SoundEvent> GLIDER_WARN  = register("glider_warn");   // loop
+
     //Bell
     public static final DeferredHolder<SoundEvent, SoundEvent> POCKET_BELL_RING = register("pocket_bell_ring");
 

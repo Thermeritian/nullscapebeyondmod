@@ -71,6 +71,13 @@
       "nscapebeyond:class/charger/bonk"
     ]
   },
+
+  "glider_bonk":  { "sounds": [ "nscapebeyond:class/glider/glider_bonk" ] },
+  "glider_close": { "sounds": [ "nscapebeyond:class/glider/glider_close" ] },
+  "glider_jump":  { "sounds": [ "nscapebeyond:class/glider/glider_jump" ] },
+  "glider_open":  { "sounds": [ "nscapebeyond:class/glider/glider_open" ] },
+  "glider_warn":  { "sounds": [ "nscapebeyond:class/glider/glider_warn" ] },
+
   "block.tile.walk": {
     "sounds": [
       "nscapebeyond:block/tile/tile_walk1",

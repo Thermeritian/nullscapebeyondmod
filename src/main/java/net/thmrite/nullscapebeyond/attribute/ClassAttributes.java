@@ -29,6 +29,7 @@ public final class ClassAttributes {
 
     public static final String DIVER = "DIVER";
     public static final String CHARGER = "CHARGER";
+    public static final String GLIDER = "GLIDER";
 
     public static final String BONK = "BONK";
     public static final String SLIDE = "SLIDE";
@@ -83,10 +84,33 @@ public final class ClassAttributes {
     public static final Entry QUICKDROP_SPEED      = reg(CHARGER, "charge_quickdrop_speed", "Quickdrop (b/t)",    1.2,  0,     5);
     public static final Entry WATER_SKIP_RATIO     = reg(CHARGER, "charge_water_skip_ratio", "Water Skip Speed (0-1)", 0.97, 0,    1);
     // Charger (Ninja Belt)
-    public static final Entry NINJA_LONG_JUMP_SPEED    = reg(NINJA_BELT, "ninja_long_jump_speed",    "Long Jump Speed (x)",    1.3,  0, 4);
-    public static final Entry NINJA_LONG_JUMP_HEIGHT   = reg(NINJA_BELT, "ninja_long_jump_height",   "Long Jump Height (b/t)", 0.5,  0, 2);
+    public static final Entry NINJA_LONG_JUMP_SPEED    = reg(NINJA_BELT, "ninja_long_jump_speed",    "Long Jump Speed (x)",    3,  0, 4);
+    public static final Entry NINJA_LONG_JUMP_HEIGHT   = reg(NINJA_BELT, "ninja_long_jump_height",   "Long Jump Height (b/t)", 1.5,  0, 2);
     // Charger (Shark Tail)
     public static final Entry SHARK_TAIL_RISE          = reg(SHARK_TAIL, "shark_tail_rise_speed",    "Platform Rise (b/t)",    0.05, 0, 0.5);
+
+    // Glider
+    public static final Entry GLIDE_GRAVITY            = reg(GLIDER, "glide_gravity",            "Glide Gravity (b/t)",      0.08, 0,   0.5);
+    public static final Entry GLIDE_LIFT               = reg(GLIDER, "glide_lift",               "Glide Lift (x gravity)",   0.75, 0,   2);
+    public static final Entry GLIDE_DIVE_GAIN          = reg(GLIDER, "glide_dive_gain",          "Glide Dive Speed Gain",    0.1,  0,   1);
+    public static final Entry GLIDE_CLIMB_LOSS         = reg(GLIDER, "glide_climb_loss",         "Glide Climb Speed Loss",   0.04, 0,   0.5);
+    public static final Entry GLIDE_DRAG               = reg(GLIDER, "glide_drag",               "Glide Drag (x/t)",         0.99, 0.5, 1);
+    public static final Entry GLIDE_DRAG_VERTICAL      = reg(GLIDER, "glide_drag_vertical",      "Glide Vertical Drag (x/t)", 0.98, 0.5, 1);
+    public static final Entry GLIDE_MAX_SPEED          = reg(GLIDER, "glide_max_speed",          "Glide Max Speed (b/t)",    3.0,  0.1, 10);
+    public static final Entry GLIDE_STAMINA_COST       = reg(GLIDER, "glide_stamina_cost",       "Glide Stamina (/t)",       0.5,  0,   50);
+    public static final Entry GLIDE_START_STAMINA      = reg(GLIDER, "glide_start_stamina",      "Glide Start Stamina",      10,   0,   1000);
+    public static final Entry GLIDE_AIR_REGEN_SCALE    = reg(GLIDER, "glide_air_regen_scale",    "Air Regen Scale (x)",      0.25, 0,   1);
+    public static final Entry GLIDE_LOW_STAMINA_BONUS  = reg(GLIDER, "glide_low_stamina_bonus",  "Low Stamina Regen Bonus",  1.0,  0,   5);
+    // Glider (Nina Belt)
+    public static final Entry NINJA_GLIDE_BOOST_H      = reg(NINJA_BELT, "ninja_glide_boost_h",  "Glide Jump Horizontal",    0.5,  0,   3);
+    public static final Entry NINJA_GLIDE_BOOST_V      = reg(NINJA_BELT, "ninja_glide_boost_v",  "Glide Jump Vertical",      0.5,  0,   3);
+    public static final Entry NINJA_GLIDE_JUMPS        = reg(NINJA_BELT, "ninja_glide_jumps",    "Glide Jumps per Airtime",  1,    0,   16);
+    // Glider (Shark tail)
+    public static final Entry SHARK_GLIDE_BOOST        = reg(SHARK_TAIL, "shark_glide_boost",    "Glide Boost (b/t^2)",      0.06, 0,   1);
+    public static final Entry SHARK_GLIDE_KICK         = reg(SHARK_TAIL, "shark_glide_kick",     "Glide Boost Kick (b/t)",   0.4,  0,   3);
+    public static final Entry SHARK_GLIDE_SPEED_MULT   = reg(SHARK_TAIL, "shark_glide_speed_mult", "Boosted Max Speed (x)",  1.3,  1,   4);
+    public static final Entry SHARK_GLIDE_DRAIN        = reg(SHARK_TAIL, "shark_glide_drain",    "Boosted Stamina Drain (x)", 5.0, 1,   10);
+
 
     //Bonking
     public static final Entry BONK_MIN_SPEED       = reg(BONK,    "bonk_min_speed",       "Bonk Min Speed (b/t)", 0.5,  0,     5);

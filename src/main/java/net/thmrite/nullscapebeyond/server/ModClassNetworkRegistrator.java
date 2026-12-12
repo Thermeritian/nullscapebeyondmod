@@ -4,10 +4,7 @@ import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.common.EventBusSubscriber;
 import net.neoforged.neoforge.network.event.RegisterPayloadHandlersEvent;
 import net.thmrite.nullscapebeyond.NullscapeBeyond;
-import net.thmrite.nullscapebeyond.server.classnetwork.ChargerEventPayload;
-import net.thmrite.nullscapebeyond.server.classnetwork.DiverEventPayload;
-import net.thmrite.nullscapebeyond.server.classnetwork.DiverNetwork;
-import net.thmrite.nullscapebeyond.server.classnetwork.ChargerNetwork;
+import net.thmrite.nullscapebeyond.server.classnetwork.*;
 
 @EventBusSubscriber(modid = NullscapeBeyond.MODID)
 public abstract class ModClassNetworkRegistrator {
@@ -18,5 +15,7 @@ public abstract class ModClassNetworkRegistrator {
         var registrar = event.registrar(PROTOCOL_VERSION);
         registrar.playToServer(ChargerEventPayload.TYPE, ChargerEventPayload.CODEC, ChargerNetwork::handle);
         registrar.playToServer(DiverEventPayload.TYPE, DiverEventPayload.CODEC, DiverNetwork::handle);
+        registrar.playToServer(GliderEventPayload.TYPE, GliderEventPayload.CODEC, GliderNetwork::handle);
+
     }
 }
